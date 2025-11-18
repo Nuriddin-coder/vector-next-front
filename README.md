@@ -75,4 +75,4 @@ docker-compose logs -f
 
 ```
 docker-compose up -d --build
-```
+```# vector-next-front

@@ -1,0 +1,19 @@
+import React from "react";
+
+export const PauseMainIcon = () => {
+  return (
+    <svg
+      width="36px"
+      height="36px"
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      className="w-5 h-5"
+    >
+      <path
+        d="M4.8 3h4.4a.8.8 0 0 1 .8.8v16.4a.8.8 0 0 1-.8.8H4.8a.8.8 0 0 1-.8-.8V3.8a.8.8 0 0 1 .8-.8ZM14.8 3h4.4a.8.8 0 0 1 .8.8v16.4a.8.8 0 0 1-.8.8h-4.4a.8.8 0 0 1-.8-.8V3.8a.8.8 0 0 1 .8-.8Z"
+        fill="#3D1BBA"
+      />
+    </svg>
+  );
+};

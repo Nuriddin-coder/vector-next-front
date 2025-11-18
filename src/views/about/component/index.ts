@@ -1,0 +1,9 @@
+export { VacanciesSubmitForm } from "./vacancies-submit-form";
+export { TeamMemberSection } from "./team-member-section";
+export { CertificateCard } from "./certificate-card";
+export { AboutHero } from "./aboutMain/about-hero";
+export { AboutNumbers } from "./aboutMain/about-numbers";
+export { AboutTools } from "./aboutMain/about-tools";
+export { AboutValue } from "./aboutMain/about-value";
+export { AboutOpinions } from "./aboutMain/about-opinions";
+export { OpinionsSwiper } from "./aboutMain/opinions-swiper";

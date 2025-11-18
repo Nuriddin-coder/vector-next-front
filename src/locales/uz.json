@@ -1,0 +1,1167 @@
+{
+  "main": {
+    "1": {
+      "text": "Buyurtma bering – Kutishga ulgurmasingizdan yetib boramiz",
+      "title": "Bizda 18 xil – jumladan Comfort, Bolalar, VIP, Yetkazib berish va Tez tibbiy yordam tariflari mavjud. Ishoning, ularning orasida sizga mos keladigani ham albatta topiladi!",
+      "btn": "Buyurtma berish"
+    },
+    "2": {
+      "text": "Vector bilan bo‘sh vaqtingizni daromadga aylantiring – Yo'lda esa sizga qulaylik hamrohlik qiladi!",
+      "title": "Hech qanday ortiqcha shartlarsiz, past foizli komissiya bilan, o‘zingiz istagan paytda ishlang. Vector siz kabi qat‘iyatli haydovchilarni kutmoqda!",
+      "btn": "Haydovchi",
+      "btn2": "Batafsil ma'lumot"
+    },
+    "3": {
+      "textfirst": "Harakatda bo‘ling – Vector bilan yuring",
+      "text": "Qayerga yo‘l olsangiz ham, Vector Taxi bilan manzilingizga tez, xavfsiz va qulay yetib borasiz.",
+      "info": " - Tez va oson to‘lov tizimi",
+      "info2": " - Har safaringiz – ishonchli va qulay",
+      "info3": " - Buyurtma qiling, bir necha daqiqada yoningizda bo‘lamiz",
+      "btn": "Hozir buyurtma qilish",
+      "btn2": "Batafsil o‘rganish"
+    },
+    "4": {
+      "text": "Mazkur tarifga buyurtma berish orqali siz maksimal qulaylikka ega bo‘lasiz",
+      "title": "Vector VIP – bu oddiy taxi xizmati emas, balki sizga xos alohida yondashuv, nafaqat rasmiy tadbirlar va uchrashuvlar, balki shaxsiy safarlar uchun ham ideal tanlovdir. ",
+      "info": " - Har bir mijozga shaxsiy yondashuv",
+      "info2": " - Premium toifadagi, hashamatli va zamonaviy avtomobillar",
+      "info3": " - Har bir safar – komfort, xotirjamlik va premium xizmatning cho‘qqisi",
+      "text1": "Siz mukammallikni tanlaysiz – biz esa uni taqdim etamiz. Unutmang: siz har doim eng yaxshisiga loyiqsiz!",
+      "btn": "VIP buyurtma qilish"
+    },
+    "swiper": {
+      "text": "Qulay tarifni tanlang – Ehtiyojlaringizga mos xizmatni bizda topasiz",
+      "book": "Buyurtma",
+      "more": "Batafsil",
+      "tariffs": {
+        "easy": {
+          "title": "Ancha arzon",
+          "info": "O‘zingizga qulay bo‘lgan istalgan vaqtda yo‘lga chiqing va hamyonbop narxga manzilga yetib boring."
+        },
+        "comfort": {
+          "title": "Qulaylik va kenglik",
+          "info": "Ko‘proq darajadagi qulaylik va yaxshiroq xizmat sifati bilan farqlanadi."
+        },
+        "comfort_max": {
+          "title": "Qulaylik darajasi yuqori",
+          "info": "Keng salonli hamda ko‘proq qulaylikka ega avtomobilda har kuni unutilmas safarga chiqing."
+        },
+        "premier": {
+          "title": "Xotirjam safar",
+          "info": "Shovqinsiz, qulay va zamonaviy avtomobil sizni xotirjam manzil sari eltadi."
+        },
+        "elite": {
+          "title": "Yuqori darajadagi xizmat",
+          "info": "Yuqori sifatli xizmatni taqdim etadigan qimmat avtomobillar bilan sayohat qiling. Tez, qulay va ishonchli safarlar uchun a‘lo tanlov."
+        },
+        "vip": {
+          "title": "Shaxsiy qulaylik",
+          "info": "Ushbu tarif doirasida qanday rusumdagi avtomobillar sizga xizmat ko‘rsatishini bilib oling.",
+          "other": {
+            "vip1": {
+              "infoOther": "Mercedes Benz Maybach"
+            },
+            "vip2": {
+              "infoOther": "Rolls-Royce Spectre"
+            },
+            "vip3": {
+              "infoOther": "Mercedes G 500 Gelendvagen"
+            },
+            "vip4": {
+              "infoOther": "Range Rover Sport"
+            }
+          }
+        },
+        "intercity": {
+          "name": "Shaharlararo",
+          "title": "Uzog‘ingizni yaqin qilamiz",
+          "info": "Shaharlararo qatnash va jo‘natma yuborish uchun qanday tariflar borligini bilib oling.",
+          "other": {
+            "intercity1": {
+              "nameOther": "Easy",
+              "infoOther": "Arzonligi bilan ajralib turadigan eng oddiy tarif."
+            },
+            "intercity2": {
+              "nameOther": "Comfort",
+              "infoOther": "Oddiy tariflardagidan ko‘ra ko‘proq qulaylikni his qiling."
+            },
+            "intercity3": {
+              "nameOther": "Comfort Max",
+              "infoOther": "Ko‘proq darajadagi qulaylik, kengroq salon va yaxshiroq xizmat sifati bilan farqlanadi."
+            },
+            "intercity4": {
+              "nameOther": "Premier",
+              "infoOther": "Shovqinsiz, qulay va zamonaviy avtomobil sizni xotirjam manzil sari eltadi."
+            },
+            "intercity5": {
+              "nameOther": "Jo‘natma",
+              "infoOther": "Ushbu maxsus tarif orqali jo‘natmalaringizni o‘z vaqtida, xavfsiz va holatiga shikast yetkazmagan holda kerakli manzilga eltamiz."
+            }
+          }
+        },
+        "children": {
+          "name": "Bolalar",
+          "title": "Bolalar uchun qulay va xavfsiz",
+          "info": "Farzandingiz bilan sayohat qilish uchun maxsus moslashtirilgan transport."
+        },
+        "ambulance": {
+          "name": "Tez yordam",
+          "title": "Shoshilinch holatlar uchun",
+          "info": "Zudlik bilan favqulodda tibbiy yordam kerak bo‘lganda, ishonchli va tez yetib keluvchi xizmat."
+        },
+        "delivery": {
+          "name": "Yetkazib berish",
+          "title": "Tez va ishonchli xizmat",
+          "info": "Hujjat yoki buyurtmalaringizni belgilangan manzilga tez va xavfsiz yetkazamiz."
+        },
+        "minivan_and_bus": {
+          "name": "Miniven va Avtobus",
+          "title": "Katta guruhlar uchun qulay",
+          "info": "Jamoaviy sayohatlar uchun ideal transport vositasi.",
+          "other": {
+            "minibus1": {
+              "infoOther": "Yo‘lovchi sig‘imi – 35"
+            },
+            "minibus2": {
+              "infoOther": "Yo‘lovchi sig‘imi – 49"
+            },
+            "minivan1": {
+              "infoOther": "Yo‘lovchi sig‘imi – 7"
+            },
+            "minivan2": {
+              "infoOther": "Yo‘lovchi sig‘imi – 14"
+            },
+            "minivan3": {
+              "infoOther": "Yo‘lovchi sig‘imi – 19"
+            }
+          }
+        },
+        "truck": {
+          "name": "Yuk avtomobili",
+          "title": "Yuk tashish uchun qulay",
+          "info": "Ushbu tarif doirasida yuklaringizni xavfsiz va qulay tashish uchun qanday turdagi avtomobillar xizmat ko‘rsatishini bilib oling.",
+          "other": {
+            "truck1": {
+              "nameOther": "Yuk avtomobili-S",
+              "infoOther": "Uzunligi 220 sm, kengligi 120 sm, balandligi 150 sm — Yuk ko‘tarish quvvati: 600 kg gacha"
+            },
+            "truck2": {
+              "nameOther": "Yuk avtomobili-M",
+              "infoOther": "Uzunligi 300 sm, kengligi 160 sm, balandligi 180 sm — Yuk ko‘tarish quvvati: 1500 kg gacha"
+            },
+            "truck3": {
+              "nameOther": "Yuk avtomobili-L",
+              "infoOther": "Uzunligi 285 sm, kengligi 165 sm, balandligi 175 sm — Yuk ko‘tarish quvvati: 2000 kg gacha"
+            },
+            "truck4": {
+              "nameOther": "Yuk avtomobili-XL",
+              "infoOther": "Uzunligi 400 sm, kengligi 200 sm, balandligi 210 sm — Yuk ko‘tarish quvvati: 2500 kg gacha"
+            },
+            "truck5": {
+              "nameOther": "Yuk avtomobili-2XL",
+              "infoOther": "Uzunligi 480 sm, kengligi 215 sm, balandligi 200 sm — Yuk ko‘tarish quvvati: 5000 kg gacha"
+            },
+            "truck6": {
+              "nameOther": "Yuk avtomobili-3XL",
+              "infoOther": "Uzunligi 700 sm, kengligi 240 sm, balandligi 200 sm — Yuk ko‘tarish quvvati: 10000 kg gacha"
+            }
+          }
+        },
+        "dump_truck": {
+          "name": "Samosval",
+          "title": "Qulay yuk tashish va tushirish",
+          "info": "Ushbu tarif doirasida yuklaringizni tez va xavfsiz tushirish uchun qanday turdagi avtomobillar xizmat ko‘rsatishini bilib oling.",
+          "other": {
+            "dump_truck1": {
+              "nameOther": "ZIL",
+              "infoOther": "Sig‘imi 6 m³"
+            },
+            "dump_truck2": {
+              "nameOther": "KamAZ",
+              "infoOther": "Sig‘imi 9 m³"
+            },
+            "dump_truck3": {
+              "nameOther": "Howo",
+              "infoOther": "Sig‘imi 23 m³"
+            }
+          }
+        },
+        "tow_truck": {
+          "name": "Evakuator",
+          "title": "Avtomobilni tashish xizmati",
+          "info": "Avtomobilingiz nosoz yoki noto‘g‘ri joyda to‘xtagan bo‘lsa, ishonchli va tez evakuatsiya xizmati."
+        },
+        "truck_crane": {
+          "name": "Avtokran",
+          "title": "Og‘ir yuklarni ko‘tarish xizmati",
+          "info": "Ushbu tarif doirasida og‘ir yuklarni ko‘tarish va tashish uchun qanday turdagi avtomobillar borligini bilib oling.",
+          "avtokran1": {
+            "nameOther": "Avtokran-S",
+            "infoOther": "O‘q uzunligi: 14 metrgacha. Yuk ko‘tarish quvvati: 12 000 kg gacha"
+          },
+          "avtokran2": {
+            "nameOther": "Avtokran-M",
+            "infoOther": "O‘q uzunligi: 18 metrgacha. Yuk ko‘tarish quvvati: 16 000 kg gacha"
+          },
+          "avtokran3": {
+            "nameOther": "Avtokran-L",
+            "infoOther": "O‘q uzunligi: 28 metrgacha. Yuk ko‘tarish quvvati: 25 000 kg gacha"
+          },
+          "avtokran4": {
+            "nameOther": "Avtokran-XL",
+            "infoOther": "O‘q uzunligi: 30 metrgacha. Yuk ko‘tarish quvvati: 32 000 kg gacha"
+          },
+          "avtokran5": {
+            "nameOther": "Avtokran-2XL",
+            "infoOther": "O‘q uzunligi: 42 metrgacha. Yuk ko‘tarish quvvati: 35 000 kg gacha"
+          },
+          "avtokran6": {
+            "nameOther": "Avtokran-3XL",
+            "infoOther": "O‘q uzunligi: 44 metrgacha. Yuk ko‘tarish quvvati: 50 000 kg gacha"
+          },
+          "avtokran7": {
+            "nameOther": "Avtokran-4XL",
+            "infoOther": "O‘q uzunligi: 50 metrgacha. Yuk ko‘tarish quvvati: 70 000 kg gacha"
+          }
+        },
+        "aerial_platform": {
+          "name": "Avtovishka",
+          "title": "Balandlikdagi ishlar uchun",
+          "info": "Baland joylarda xavfsiz ishlash uchun maxsus platforma xizmatlarini ko‘rsatuvchi qanday transportlar borligini bilib oling.",
+          "avtovishka1": {
+            "nameOther": "Havo platformasi-S",
+            "infoOther": "O‘q uzunligi: 12 metrgacha. Yuk ko‘tarish quvvati: 300 kg gacha"
+          },
+          "avtovishka2": {
+            "nameOther": "Havo platformasi-M",
+            "infoOther": "O‘q uzunligi: 18 metrgacha. Yuk ko‘tarish quvvati: 300 kg gacha"
+          },
+          "avtovishka3": {
+            "nameOther": "Havo platformasi-L",
+            "infoOther": "O‘q uzunligi: 28 metrgacha. Yuk ko‘tarish quvvati: 300 kg gacha"
+          },
+          "avtovishka4": {
+            "nameOther": "Havo platformasi-XL",
+            "infoOther": "O‘q uzunligi: 32 metrgacha. Yuk ko‘tarish quvvati: 300 kg gacha"
+          },
+          "avtovishka5": {
+            "nameOther": "Havo platformasi-2XL",
+            "infoOther": "O‘q uzunligi: 45 metrgacha. Yuk ko‘tarish quvvati: 300 kg gacha"
+          },
+          "avtovishka6": {
+            "nameOther": "Havo platformasi-3XL",
+            "infoOther": "O‘q uzunligi: 52 metrgacha. Yuk ko‘tarish quvvati: 300 kg gacha"
+          }
+        },
+        "crane_manipulator": {
+          "name": "Kran-manipulyator",
+          "title": "Ko‘p funksiyali yuk ko‘tarish",
+          "info": "Yuklarni ko‘tarish va tushirish uchun moslashuvchan va qulay qanday transport xizmatlari mavjudligini bilib oling.",
+          "manipulyator1": {
+            "nameOther": "Manipulyator-S",
+            "infoOther": "O‘q uzunligi 12 sm. Kran yuk kotarish quvvati 4000 kg – texnikaning yuk tashish quvvati: 8000 kg"
+          },
+          "manipulyator2": {
+            "nameOther": "Manipulyator-M",
+            "infoOther": "O‘q uzunligi 16 sm. Kran yuk kotarish quvvati 5000 kg – texnikaning yuk tashish quvvati: 8000 kg"
+          },
+          "manipulyator3": {
+            "nameOther": "Manipulyator-L",
+            "infoOther": "O‘q uzunligi 18 sm. Kran yuk kotarish quvvati 5000 kg – texnikaning yuk tashish quvvati: 8000 kg"
+          },
+          "manipulyator4": {
+            "nameOther": "Manipulyator-XL",
+            "infoOther": "O‘q uzunligi 20 sm. Kran yuk kotarish quvvati 10000 kg – texnikaning yuk tashish quvvati: 8000 kg"
+          },
+          "manipulyator5": {
+            "nameOther": "Manipulyator-2XL",
+            "infoOther": "O‘q uzunligi 25 sm. Kran yuk kotarish quvvati 16000 kg – texnikaning yuk tashish quvvati: 8000 kg"
+          }
+        }
+      }
+    },
+    "5": {
+      "text": "Vector Business – Ishonchli hamkorlik",
+      "title": "Yo‘lovchi va yuk tashish sohasida ishonchli, samarali va o‘z vaqtida bajariladigan xizmat izlayapsizmi? Vector Business – sizning biznesingiz uchun ishonchli transport va logistika xizmatlarini taklif qiladi.",
+      "btn": "Biz bilan bog‘lanish"
+    },
+    "6": {
+      "text": " Xavfsizligingizni taminlash – Biz uchun ustuvor vazifa",
+      "title": "– Vectorda xavfsizlik masalasi har doim birinchi o‘rinda turadi. Bizning har bir haydovchimizga maxsus xavfsizlik yo'riqnomasi beriladi.",
+      "title1": "– Ish vaqtida doimiy ravishda ularning harakati nazorat ostida bo‘ladi. Barcha tariflar bo‘yicha xavfsizlik yuqori darajada ta‘minlanadi, shu sababli har galgi safarda o‘zingizni xavfsiz va xotirjam his qilasiz.",
+      "btn": "Xavfsizlik haqida o‘qing"
+    },
+    "7": {
+      "text": " Vector Ambulance – Xususiy tez tibbiy yordam",
+      "title": "Inson salomatligi bilan bog‘liq favqulodda vaziyatlarda har bir soniya juda muhim! Vector Ambulance siz uchun xususiy shifoxonalar bilan hamkorlikda tezkor, sifatli va professional tibbiy yordam xizmatini ta‘minlaydi.",
+      "btn": "Tez yordam chaqirish"
+    },
+    "8": {
+      "h2": "Ilovalarni yuklab oling va foydalanishni boshlang!",
+      "p1": "QR-kodni skaner qiling va yo‘lovchilar uchun Vector taxi ilovasini yuklab oling.",
+      "p2": "QR-kodni skaner qiling va haydovchilar uchun mo‘ljallangan ilovani yuklab oling.",
+      "link1": "Yo'lovchi ilovasini yuklab oling",
+      "link2": "Haydovchi ilovasini yuklab oling"
+    }
+  },
+  "drivermain": {
+    "1": {
+      "text": "Vector bilan o‘zingiz istagan vaqtda ishlab pul toping",
+      "btn": "Haydovchi bo'lish"
+    },
+    "2": {
+      "text": "Endi kunlab kutishga hojat yo‘q!",
+      "title": "Vector bilan daromadingizni PayMe, Click yoki UzCard orqali bir zumda yechib oling. Bizning to‘lov tizimimiz sizga pulni har kuni olish imkonini beradi.",
+      "btnlink": "To'lovlar qanday ishlashini o'rganish"
+    },
+    "3": {
+      "text": "Ko‘proq safar qiling — Ko‘proq bonuslarga ega bo‘ling",
+      "title": "Tig‘iz paytlarda yanada ko‘proq daromad qiling! Chaqiruvlar ko‘paygan vaqtlarda ishlang yoki safarlar bo‘yicha berilgan vazifalarni bajaring va qo‘shimcha daromadga ega bo‘ling.",
+      "btnlink": "Bonus imkoniyatlarini ko'rish"
+    },
+    "4": {
+      "text": "Qanday boshlash mumkin?",
+      "title": "Vector bilan daromad qilishni boshlash juda oson. Buning uchun ariza topshirish talablari bo‘yicha ko‘rsatmalarimiz bilan tanishing.",
+      "btnlink": "Hoziroq ariza topshiring"
+    }
+  },
+  "becomedriver": {
+    "heading": {
+      "header": "Salom, bo'lajak haydovchi!",
+      "text": "Vektor Taxi haydovchisi bo‘lish maqsadida ariza topshirish uchun bizning haydovchilar uchun mo‘ljallangan maxsus dasturimizni pastdagi havoladan o‘tib yoki QR kodni skaner qilish orqali yuklab oling va undan ro‘yxatdan o‘ting. Shundan so‘ng, haydovchi bo‘lish uchun ariza berish bo‘limiga o‘tib, telefon raqamingizni qoldiring – biz sizga haydovchi sifatida ro‘yxatdan o‘tishga yordam beramiz va darhol daromad topishga tayyor bo‘lasiz!",
+      "b1": "Ilovani yuklab olish uchun QR-kodni skaner qiling",
+      "link": "Ilovani yuklash"
+    },
+    "why": {
+      "h2": "Nega aynan Vektor Taxi haydovchisi bo'lish kerak?",
+      "column1": "Har kunlik ishonchli daromad",
+      "text1": "Vector bilan hamkorlik qilib, siz har kuni barqaror va ishonchli daromad topasiz. Moslashuvchan ish jadvali, uzluksiz buyurtmalar va zudlik bilan amalga oshiriladigan to‘lovlar – hech qanday kechikish va ortiqcha boshog‘riqlarsiz.",
+      "column2": "Shaffof va adolatli to‘lov tizimi",
+      "text2": "Daromadingizni aniq kuzatib boring. Hech qanday yashirin to‘lovlar yoki chalkash qoidalarsiz – tushgan to‘lovlarning 90% gacha qismini o‘zingiz olasiz.",
+      "column3": "Ko'proq tanlov – ko'proq erkinlik",
+      "text3": "Qaysi tarif sizga mos bo‘lsa, o‘shani tanlang. Easy va Premiumdan tortib, Bolalar uchun maxsus, Yuk tashish, Tez yordam va Texnik xizmat ko‘rsatish tariflarigacha – har qanday ehtiyojingizga mos yechim bizda bor.",
+      "column4": "Doimiy yordam, 24/7",
+      "text4": "Haydovchilik faoliyatingiz xotirjam va muammosiz kechishi uchun bizning jamoamiz sutkasiga 24 soat, haftaning har kuni onlayn yordamga tayyor."
+    },
+    "how_vector_works": "Vektor Taxi bilan hamkorlikda haydovchilik qilish jarayoni qanday kechadi",
+    "steps": [
+      {
+        "img": "/IMG/step.png",
+        "name": "Ulaning va haydang",
+        "title": "Ilovani ochib, atigi bir tugmani bosish orqali haydovchilik holatingizni faollashtiring va buyurtmalarni qabul qilishni boshlang."
+      },
+      {
+        "img": "/IMG/step.png",
+        "name": "Har bir buyurtma haqida oldindan ma‘lumot oling",
+        "title": "Yo‘lovchining manzili, borish nuqtasi va to‘lov summasi haqida oldindan ma‘lumot oling."
+      },
+      {
+        "img": "/IMG/step.png",
+        "name": "Safarni yakunlang va darhol daromad oling",
+        "title": "Safarlarni muammosiz bajaring, darhol pul oling. Hech qanday kechikishlar va ortiqcha qog‘ozbozliklarsiz."
+      }
+    ],
+    "insurance": {
+      "h2_1": "Yo‘lovchilar reytingi — Xavfsizlik va hurmat kafolati",
+      "text2": "Xavfsizlik va o‘zaro hurmat – bizning ustuvor tamoyilimiz. Safar boshlanishidan avval, har bir yo‘lovchi sinchiklab tekshiriladi, reyting tizimi esa haydovchi va yo‘lovchi o‘rtasida ishonchli hamda sog‘lom munosabatni ta‘minlaydi."
+    },
+    "faqTitle": "Tez-tez so‘raladigan savollar",
+    "faq": [
+      {
+        "question": "Vectorda qanday tariflar bor?",
+        "answer": "Bizda 18 xil tarif mavjud: Easy, Premium, Bolalar uchun maxsus, Tez yordam, Yuk tashish va Texnik xizmat ko‘rsatish – har biri aniq belgilangan daromad imkoniyatlariga ega."
+      },
+      {
+        "question": "Qachon va qayerda kira qilish foydaliroq?",
+        "answer": "Avvalo Vektor Taxi bilan istalgan vaqtda foydali! Yo‘lovchilar eng ko‘p bo‘ladigan asosiy vaqtlar esa, kunning ertalabki va kechki paytlaridir. Shuningdek, haftaning dam olish kunlari va juma kunida ham buyurtmalar soni oshadi. Shaharda, aeroportlarda yoki hududlararo haydash – tanlov o‘zingizda."
+      },
+      {
+        "question": "Vektor Taxi bilan haydash xavfsizmi?",
+        "answer": "Albatta! Sizning xavfsizligingiz – bizning ustuvorligimiz. Biz qat‘iy haydovchi va yo‘lovchi tekshiruvlari, xavfsizlik bo‘yicha maxsus o‘quvlar, ilova ichidagi favqulodda holat tugmasi hamda to‘liq sug‘urtalash tizimi orqali sizni har bir safarda himoyalaymiz."
+      },
+      {
+        "question": "Qanday va qachon to'lov olinadi?",
+        "answer": "Daromadingiz siz tanlagan bank yoki to'lov ilovasiga darhol o'tkaziladi."
+      },
+      {
+        "question": "Vektor Taxi haydovchisi bo'lish qanday his?",
+        "answer": "Bu – erkinlik, o‘zingizga mos ish vaqti, barqaror daromad, doimiy buyurtmalar va tunu kun aloqada bo‘ladigan professional qo‘llab-quvvatlash xizmati demakdir. Har kuni minglab o‘zbekistonlik haydovchilar aynan Vektor Taxini tanlaydi – siz ham ularga qo‘shiling!"
+      },
+      {
+        "question": "Avtomobil parvarishi va xarajatlar haqida-chi?",
+        "answer": "Avtomobilingizdan samarali foydalanish uchun aniq tavsiyalar taqdim etamiz. Mutaxassislarimizning yordami sizning xarajatlaringizni kamaytirishga yordam beradi."
+      },
+      {
+        "question": "Kira qilishni boshlash uchun qanday hujjatlar kerak?",
+        "answer": "Haydovchilik guvohnomasi, sug‘urta polisi, shaxsni tasdiqlovchi hujjat va qisqa texnik ko‘rikdan o‘tish. Shu bilan kifoya!"
+      }
+    ]
+  },
+  "earnings": {
+    "header": {
+      "text": "Haydovchining to'lov qo'llanmasi",
+      "title": "Ishonchli daromad",
+      "text1": "Yo‘lovchilar sizga ishonishadi. Siz esa Vector bilan yaxshi daromad topishga ishonch bildirishingiz mumkin. Yaxshi daromad topishga yordam beradigan vositalar va strategiyalar bilan tanishing.",
+      "btn": "Ariza topshiring"
+    },
+    "how": {
+      "title": "Qanday daromad olinadi",
+      "link1": "Har bir safardan tushadigan daromadni aniq ko'rib boring",
+      "link2": "Yo'lovchilar ko'p va avtomobillarga talab yuqori bo'lgan manzillarni kuzatib turishingiz mumkin",
+      "link3": "Bonuslar orqali tezroq va ko'proq daromad qiling",
+      "link4": "Choychaqalarning 100%i sizga qoladi"
+    },
+    "transparent": {
+      "h3": "Har bir safardan aniq daromad",
+      "text": "Umumiy daromadingizning eng katta qismi odatda har bir safardan olinadigan tarifga bog'liq bo'ladi."
+    },
+    "track": {
+      "1": {
+        "h2_1": "Daromadingizni oldindan ko'ring",
+        "text": "Siz o‘z sayohatingiz tafsilotlarini va u uchun beriladigan aniq to‘lov miqdorini oldindan ko‘rishingiz mumkin. Bu sizga talab va daromad yuqori hududlarni oldindan ko‘rib, asosan o‘sha yerda ishlash imkonini beradi.",
+        "h4": "Tarif quyidagilarga asoslanadi:",
+        "list1": "Safarni tugatish uchun taxminiy vaqt va masofa",
+        "list2": "Yo'lovchini olishgacha bo'lgan masofa",
+        "list3": "Hudud atrofidagi buyurtmalar soni",
+        "list4": "Yo'lda nechta haydovchi borligi",
+        "list5": "Boriladigan manzildagi tirbandlik darajasi"
+      },
+      "2": {
+        "h2_2": "Daromadingiz aniq – Ilovada qancha topishingizni oldindan ko‘rasiz",
+        "text2": "— Har bir safardan tushadigan pul qanday taqsimlanishini aniq ko‘rasiz: siz, Vector va boshqa to‘lovlar o‘rtasida.",
+        "h4_2": "Har bir chaqiruvdan maksimal daromad topish",
+        "text3": "— Sizda tashqi to‘lovlardan so‘ng qancha pul topishingiz mumkinligini kuzatish imkoniyati bor.",
+        "h4_3": "Ilovada barchasini kuzating",
+        "text4": "— Ilovadagi daromadlar oynasi sizning umumiy haftalik daromadingiz va ishlagan pulingizdan olgan ulushingizni ko‘rsatadi. Bularning hammasi bir joyda.",
+        "btn2": "Daromadlaringizni kuzating"
+      }
+    },
+    "bonuses": {
+      "h3": "Maqsadlaringizga tezroq yetish uchun bonuslar",
+      "text": "Bonuslar sizga qachon, qayerda va qancha vaqt haydash kerakligini aniqlashda yordam beradi. Bonus soatlari oldindan rejalashtiriladi. Bonus zonalar esa xaritada real vaqt rejimida paydo bo‘ladi."
+    },
+    "turbo": {
+      "title": "Bonus turlari",
+      "h3_2": "Bonus soatlari",
+      "text2": "Bonus soatlari davomida har bir safar uchun qo‘shimcha daromad topasiz. Chunki, bu vaqtda yo‘lovchilar odatdagidan ko‘proq bo‘ladi. Har haftaning bonus soatlarini tekshiring va shu paytlarda yo‘lga chiqing.",
+      "h3_3": "Bonus zonalar",
+      "text3": "Qayerda hozir ko'proq daromad olish mumkinligini xaritada ko‘ring. Xaritada bonus zonasiga kirganingizda, keyingi safar uchun daromadingizga bonus qo‘shiladi."
+    },
+    "tools": {
+      "h3": " Mijozlar ko‘p paytda yuqori daromad topishga yordam beradigan vositalar",
+      "text": "Qachon va qayerda mijozlar ko‘p bo‘lsa, o‘sha joyda haydash orqali daromadingizni maksimal darajaga yetkazing va kutish vaqtini kamaytiring. Haydovchilar uchun ilova sizga buyurtmalar ko‘p hududlarni topish va ko‘proq daromat olish uchun zarur vositalarni taqdim etadi."
+    },
+    "planner": {
+      "slides": [
+        {
+          "title": "Haftalik rejalar",
+          "text": "Barcha bonuslaringizni ko‘ring va ko‘proq daromatga erishish uchun qachon va qayerda haydash kerakligini bilib oling."
+        },
+        {
+          "title": "Talab yuqori bo‘lgan hudud atrofida ishlang",
+          "text": "Radiusni tanlang. 5-10 km oralig‘ida va gavjum joylarda faoliyat yuriting."
+        },
+        {
+          "title": "Xaritada kutish vaqtlari",
+          "text": " Jonli vaqt rejimida yo‘lovchi gavjum bo‘lgan hududlarni toping va kutish vaqtingizni qisqartiring."
+        }
+      ]
+    },
+    "keep": {
+      "h3": "Choychaqalarning 100%i sizga qoladi",
+      "text": "Yo‘lovchilar bilan yaxshi muloqot qilganingizda va yaxshi xizmat ko‘rsatganingizda, ular sizga katta miqordagi choychaqalarni berishlari mumkin. Bu – yo‘lovchilarning minnatdorchilik bildirish usulidir."
+    },
+    "faq": {
+      "h3": "Tez-tez so‘raladigan savollar",
+      "questions": [
+        {
+          "question": "Kun davomida ishlagan pullarim qachon hisobimga tushadi?",
+          "answer": "To‘lovlar har kunlik ishdan keyin hisobingizga tashlab beriladi."
+        },
+        {
+          "question": "Nega bonuslar har safar har xil miqdorda tushadi?",
+          "answer": "Bonuslar joylashuv, talab va kompaniya rag‘batlariga bog‘liq."
+        },
+        {
+          "question": "Nega har bir safardan tushadigan daromad har xil bo'ladi?",
+          "answer": "Daromad talab, kunning vaqti va bonuslarga bog‘liq holda o‘zgaradi."
+        },
+        {
+          "question": "Yo‘lovchilar eng ko‘p bo‘ladigan paytlar qaysilar?",
+          "answer": "Kunning asosan ertalabki va kechki qismida mijozlar oqimi ko‘payadi. Shuningdek, haftaning juma kunlari taxi xizmati uchun talab yuqori bo‘ladi."
+        },
+        {
+          "question": "Ilova bo'yicha savolim bor, kim bilan bog'lansam bo'ladi?",
+          "answer": "Ilova bo‘yicha o‘zingizda mavjud bo‘lgan barcha savollarni texnik yordam bo‘limiga yozishingiz, yoki qo‘llab-quvvatlash xizmatiga bog‘lanib javob olishingiz mumkin."
+        }
+      ]
+    }
+  },
+  "drivercity": {
+    "findCity": "Shahrimni topish",
+    "title": "Salom,",
+    "title1": "ahli! Shahringizda daromad topishni boshlang.",
+    "button": "Ro‘yxatdan o‘tish",
+    "text": "Qarzingizni to‘lash, erkin ish jadvali yoki yangi tanishuvlar – haydovchilik bu yo‘llarning barchasiga eshik ochadi. Vector Driver ilovasi orqali siz yaqin atrofdagi yo‘lovchilarni topasiz va o‘zingizga qulay vaqtda daromad topasiz. Safar tugagach, to‘lov naqd pul ko‘rinishida yoki ilova orqali avtomatik tarzda amalga oshiriladi, choychaqa esa to‘liq sizga qoladi.",
+    "earnSection": {
+      "title": "O‘zingizga mos shartlarda daromad oling",
+      "highDemand": {
+        "title": "Yuqori talab",
+        "text": "Qayerda va qachon ko‘p buyurtma borligini, shuningdek, shahringizda qanday bonuslar orqali ko‘proq daromad olish mumkinligini sizga doimiy ravishda xabar berib boramiz."
+      },
+      "clearEarnings": {
+        "title": "Shaffof daromad",
+        "text": "Ilova orqali har bir ishlab topgan so‘mingizni kuzatib borishingiz mumkin. Bonuslar, qo‘shimcha daromadlar va barcha tafsilotlar aniq ko‘rsatiladi."
+      },
+      "destinationMode": {
+        "title": "Uyga ketyapsizmi?",
+        "text": "Manzil rejimini yoqing – faqat yo‘lingiz bo‘ylab chiqadigan buyurtmalarni qabul qilasiz va uyga qaytish vaqtida ham daromad topasiz."
+      }
+    },
+    "earnSection2": {
+      "title": "Ish boshlash uchun kerakli talablar",
+      "gettingApproved": {
+        "title": "Ro‘yxatdan o‘tish",
+        "text": "Hududingizga qarab, haydovchilik huquqi uchun minimal yosh, smartfon mavjudligi va fon tekshiruvidan o‘tish talab qilinadi. E‘tibor bering, bu talablar shaharlar bo‘yicha farq qilishi mumkin."
+      },
+      "yourCar": {
+        "title": "Avtomobilingiz",
+        "text": "Avtomobilingizda 4 ta eshik va 5 dan 8 tagacha o‘rindiq bo‘lishi zarur. Yaxshi holatda bo‘lgan avtomobil sizga yuqori toifali tariflarda ishlash imkonini beradi. Shuningdek, avtomobilingiz shahringizdagi standartlarga mos kelishi kerak."
+      }
+    }
+  },
+  "driverhelp": {},
+  "city": {
+    "findYourCity": "Shahringizni toping",
+    "country": "Mamlakat",
+    "countryOptions": {
+      "uz": "O‘zbekiston",
+      "kz": "Qozog‘iston"
+    }
+  },
+  "ridermain": {
+    "1": {
+      "text": "Bitta ilova – Barcha safarlar uchun umumiy yechim",
+      "text2": "Shahar ichida yurishdan tortib, yuk tashish, bolalar uchun maxsus taxi yoki VIP xizmatlargacha – hammasi bitta platformada.",
+      "btn": "Boshlash"
+    },
+    "2": {
+      "title": "Hamma uchun – Ehtiyojga mos tariflar",
+      "text": "Vector ilovasi orqali hayotingizning har bir holati uchun qulay yechim topasiz. Farzandingizni kerakli joyga xavfsiz yetkazish, yuk tashish, texnik xizmat yoki tez tibbiy yordam chaqirish – bularning barchasi bir joyda."
+    },
+    "3": {
+      "title": "Local Bonus",
+      "text1": "O‘zbekiston bo‘ylab mahalliy manzillarga safar qilib bonuslar oling! Kafelar, dorixonalar, do‘konlar va boshqa hamkor joylarga borganingizda sizni chegirmalar, ballar yoki sovg‘alar kutmoqda.",
+      "t1": "Hamkor manzillarga har bir safar uchun maxsus bonuslar",
+      "t2": "Ball, chegirma yoki bepul xizmatlar shaklida mukofotlar",
+      "t3": "Shaharni kashf eting va mahalliy bizneslarni qo‘llab-quvvatlang",
+      "btn": "Ko‘proq bilish"
+    },
+    "safety": {
+      "h2": "Xavfsizligingizni taminlash – Biz uchun ustuvor vazifa",
+      "text": "Vectorda xavfsizlik masalasi har doim birinchi o‘rinda turadi. Bizning har bir haydovchimizga maxsus xavfsizlik yo'riqnomasi beriladi va ish vaqtida doimiy ravishda ularning harakati nazorat ostida bo‘ladi. Barcha tariflar bo‘yicha xavfsizlik yuqori darajada ta‘minlanadi, shu sababli har galgi safarda o‘zingizni xavfsiz va xotirjam his qilasiz.",
+      "link": "Xavfsizlik haqida o‘qing"
+    },
+    "swiper2": {
+      "header": "O‘zbekiston bo‘ylab shaharlararo sayohatlar",
+      "slidtext": "Comfort va Comfort MAX hamyonbop va qulay safarlar",
+      "slidtitle": "Mahalliy shaharlararo hamyonbop narxda safar qiling. Vector Taxining Comfort va Comfort  MAX tariflari hududlararo safarlarda bozor narxlarini taklif qiladi.",
+      "slidbtn": "Safarni boshlash",
+      "slidtext2": "Vector VIP – Shaharlararo premium darajadagi qulaylik bilan sayohat qiling",
+      "slidtitle2": "O‘zbekiston bo‘ylab shaharlararo eng yuqori darajadagi qulaylik bilan safar qiling. Sizga keng avtomobillar, lux salonlar va professional haydovchilarni taklif qilamiz – biznes safar, shovqin darajasi past yoki zamonaviy avtomobil xohlaganlar uchun a‘lo tanlov.",
+      "slidbtn2": "Safarni boshlash",
+      "slidtext3": "Jamoaviy shaharlararo transport xizmati",
+      "slidtitle3": "Ish bo‘yicha jamoaviy safarlar yoki oilaviy sayohatlar uchun Vector Taxining avtobus va miniven xizmati sayohatlaringizni xotirjam va qiziqarli qiladi.",
+      "slidbtn3": "Safarni boshlash"
+    },
+    "millions": {
+      "h2": "Yuk tashish va maxsus ehtiyojlar uchun",
+      "text": "Vectorda evakuator, havo platformasi, avtokran va boshqa maxsus texnikalar, shuningdek, har bir vazifa uchun qulay transport va hamyonbop tariflar mavjud."
+    },
+    "5": {
+      "title": "Yo‘lovchilarning fikrlari:",
+      "name": "Dilshod, Toshkent",
+      "info": "Ilova orqali taxi buyurtma qilish juda oson ekan. Avtomobil ham o‘z vaqtida yetib keldi.",
+      "name1": "Malika, Namangan",
+      "info1": "Vectordan har kuni foydalanaman – u bilan kerakli manzilga tez, xavfsiz va oddiy taxidan arzon narxga yetib boraman.",
+      "name2": "Jasur, Andijon",
+      "info2": "Boshqa taxi xizmatlaridan ham foydalanib ko‘rdim, lekin ularning orasida eng ishonchlisi Vector bo‘ldi."
+    },
+    "forRider": "Yo‘lovchi"
+  },
+  "riderbusiness": {
+    "header": {
+      "h1": "Biznesingiz uchun qulay transport yechimi",
+      "text": "O‘zbekiston bo‘ylab korporativ va yuk tashish ehtiyojlaringizni osonlashtiring. Ishonchli safarlar, muammosiz logistika, qulay boshqaruv – barchasi bitta profilda. Biznes transportingizni oson boshqaring.",
+      "btn": "Boshlash"
+    },
+    "benefits": {
+      "heading": "Kompaniyangiz uchun mos keladigan afzalliklar",
+      "title1": "Xarajatlarni oson kuzatish",
+      "text1": "Bizning xizmatimiz bilan hisobotlarni avtomatlashtiring – kamroq qog‘ozbozlik, aniqroq yozuvlar va qulay moliyaviy nazorat.",
+      "title2": "24/7 qo‘llab-quvvatlash",
+      "text2": "Korporativ mijozlar uchun bizning jamoamiz sutkasiga 24 soat, haftaning har kuni onlayn texnik yordamga tayyor. Kerakli vaqtda yordam doim siz bilan bo‘ladi.",
+      "title3": "Xarajatlarni soddalashtiring",
+      "text3": "Biznes va shaxsiy sayohatlar uchun qaysi yo‘nalish qaysi maqsadga tegishli ekanligini osongina kuzatib boring."
+    },
+    "profile": {
+      "heading": "Biznes profilingizni qanday sozlash mumkin",
+      "list1": "Vector ilovasini yuklab oling va shaxsiy hisobingizga kiring",
+      "list2": "Ilovaning bosh sahifasidan “Biznes profil” bo‘limiga o‘ting",
+      "list3": "Kompaniya ma‘lumotlari va to‘lov usulini kiriting",
+      "list4": "Safar va hisobot sozlamalarini moslang",
+      "list5": "Korporativ safarlaringizni qulay boshqarishni boshlang"
+    },
+    "heading": "Vector Biznes — Transport muammosi uchun yechim",
+    "travel": {
+      "header1": "Guruh safarlarini oson tashkil qiling",
+      "text1": "Korporativ tadbirlar, jamoaviy uchrashuvlar yoki hududlar bo‘ylab xizmat safarlari uchun qulay avtobus va mikroavtobuslarni chaqiring.",
+      "header2": "Mehmonlaringiz uchun premium avtomobillar",
+      "text2": "Biznes mehmonlar va hamkorlarni qulay va professional tarzda kutib oling.",
+      "header3": "Barcha korporativ to‘lovlar bir joyda",
+      "text3": "Barcha kompaniya to‘lovlarini yagona profil orqali tezda boshqaring – tushunarli va to‘liq hisobotlar."
+    },
+    "transportation": {
+      "title": "Jamoangiz uchun qulay va samarali transport yechimi",
+      "text": "Vector Biznes orqali transport ehtiyojlaringizni boshqarish oson, tez va samarali. Boshlash uchun hoziroq ro‘yxatdan o‘ting.",
+      "button": "Biznes safarni boshlash"
+    }
+  },
+  "riderCities": {
+    "hello": "Salom,",
+    "title": "ahli! Sizning ehtiyojlaringizga mos keng tanlovdagi tariflarimiz mavjud",
+    "tariffs": {
+      "easy": {
+        "name": "Easy",
+        "info": "Manzilingizga eng hamyonbop narxda yetkazish xizmati."
+      },
+      "children": {
+        "title": "Bolalar",
+        "info": "Farzandingiz bilan sayohat qilish uchun xavfsiz va moslashtirilgan transport xizmati."
+      },
+      "comfort": {
+        "title": "Comfort",
+        "info": "Manzilingizga odatdagidan qulayroq yetib borasiz!"
+      },
+      "comfort_max": {
+        "title": "Comfort Max",
+        "info": "Yangi, kengroq va ko‘proq qulayliklarga ega avtomobilda safar qilasiz!"
+      },
+      "premier": {
+        "title": "Premier",
+        "info": "Shovqinsiz, qulay va zamonaviy avtomobil sizni xotirjam manzil sari eltadi."
+      },
+      "elite": {
+        "title": "Elite",
+        "info": "Yuqori sifatli xizmatni taqdim etadigan qimmat avtomobillar bilan sayohat qiling. Tez, qulay va ishonchli safarlar uchun a‘lo tanlov."
+      },
+      "vip": {
+        "title": "VIP",
+        "info": "Zamonaviy avtomobillar, professional haydovchilar va yuqori darajadagi servis – har kuni maksimal qulaylikni his eting."
+      }
+    },
+    "findCity": "Shahringizni toping",
+    "title1": "bo‘ylab qulay safar qiling.",
+    "button": "Ro‘yxatdan o‘tish",
+    "paragraph": "Ishga, uchrashuvga yoki boshqa manzilga yo‘l olyapsizmi?",
+    "rideHeader": "Vector ilovasi siz turgan nuqtaga eng yaqin haydovchilarni avtomatik aniqlab, ularni sizga yo‘naltiradi. Yo‘l haqqini esa naqd pul ko‘rinishida yoki ilova orqali plastik karta bilan to‘lash mumkin.",
+    "rideHeader1": "Hoziroq buyurtma bering – qulay avtomobilda manzilingizga tez va xavfsiz yetib oling."
+  },
+  "getride": {
+    "header": "Sizning safaringiz birgina tugmani bosishdan boshlanadi",
+    "text": "Ishga ketayapsizmi, shahardan tashqariga chiqmoqchimisiz yoki maxsus transport kerakmi – Vector muammoyingizni tez va oson hal qiladi.",
+    "text1": "Safarni boshlash uchun QR-kodni skaner qiling va yo‘lovchilar uchun Vector taxi ilovasini yuklab oling."
+  },
+  "header": {
+    "select_language": "Tilni tanlang",
+    "main": {
+      "get_ride": "Buyurtma berish",
+      "safety": "Xavfsizlik",
+      "driver": "HAYDOVCHI",
+      "rider": "YO'LOVCHI",
+      "business": "Biznes",
+      "business2": "Hamkorlik",
+      "contact": "Aloqa"
+    },
+    "footer": {
+      "phone": "Telefon",
+      "email": "Elektron pochta",
+      "address": "Manzil",
+      "text": "Ma'lumotlaringizni qoldiring, siz bilan bog'lanamiz",
+      "btn": "Ro'yxatdan o'tish"
+    },
+    "driver": {
+      "earnings": "Daromadlar",
+      "cities": "Shaharlar",
+      "help": "Yordam",
+      "becomedriver": "Haydovchi bo‘lish",
+      "bonus": "Bonus"
+    },
+    "rider": {
+      "cities": "Shaharlar",
+      "forbusiness": "Biznesingiz uchun",
+      "help": "Yordam",
+      "get_ride": "Safarni boshlash"
+    },
+    "business": {
+      "products": "Mahsulotlar",
+      "solutions": "Yechimlar",
+      "customers": "Mijozlar",
+      "resources": "Resurslar",
+      "contactus": "Biz bilan bog‘laning",
+      "getstarted": "Boshlash",
+      "delivery": "Yetkazib berish",
+      "main": "Asosiy sahifa"
+    },
+    "safety": {
+      "overview": "Umumiy ko‘rinish",
+      "driver": "Haydovchi",
+      "rider": "Yo‘lovchi",
+      "community": "Hamjamiyat qoidalari",
+      "rider_verify": "Yo‘lovchini tasdiqlash",
+      "reliable": "Mehr va ko‘mak"
+    }
+  },
+  "businessmain": {
+    "header": {
+      "h2": "Biznesingizni Vector bilan rivojlantiring",
+      "text": "Vector Business hisobingiz orqali korporativ va yuk tashish bo‘yicha transport bilan bog‘liq muammolaringizga oson yechim toping. O‘zbekiston bo‘ylab ishonchli, qulay va xavfsiz transport xizmati.",
+      "btn": "Hisob yaratish"
+    },
+    "benefits": {
+      "title": "Nega aynan Vector Business?",
+      "h2": "Ehtiyojlaringizga mos xizmat",
+      "text1": "Mijozlaringiz, hamkorlaringiz va xodimlaringizni har doim xavfsiz, qulay va professional transport bilan ta‘minlang.",
+      "h2_1": "Qadrli vaqtingizni tejang",
+      "text2": "Vector bilan safar va yetkazmalar aniq reja, shaffof tizim va ishonchli boshqaruv orqali amalga oshadi. Yuklaringiz va jamoangiz o‘z vaqtida kerakli joyda bo‘lishini ta‘minlaymiz.",
+      "h2_2": "Xarajatlarni to'liq nazorat qiling",
+      "text3": "Aniq hisobotlar, oldindan rejalashtirilgan byudjet va qulay boshqaruv tizimi orqali transport xarajatlaringizni ishonchli nazorat ostiga oling."
+    },
+    "solutions": {
+      "header": "Biznesingiz uchun samarali yechimlar",
+      "h2": "Xodimlar uchun safarlar:",
+      "text1": "— Har kuni xodimlaringizni xavfsiz va o‘z vaqtida kerakli manzilga yetib borishini ‘minlang.",
+      "h2_1": "VIP mehmonlar uchun transport:",
+      "text2": "— Muhim biznes hamkorlar va mehmonlaringiz uchun professional xizmat va yuqori darajadagi avtomobillar.",
+      "h2_2": "Xarajatlarni oson boshqaring",
+      "text3": "— Shaffof hisobotlar, oldindan rejalashtirilgan xarajatlar va aniq byudjet — transport xarajatlaringizni oson nazorat qiling."
+    },
+    "swiper": {
+      "title": "Vector Businessda har bir soha uchun yechimlar bor",
+      "text": "Ishonchli transport – bu biznesdagi muvaffaqiyat kaliti yoki eng dolzarb muammolarga yechim bo‘lishi mumkin. Shuning uchun turli sohalardagi tashkilotlar o‘z mijozlari, xodimlari, bemorlar, talabalar va mehmonlari uchun bizning xizmatimizga tayanadi.",
+      "bt": "Buyurtma qilish",
+      "list": {
+        "healthcare": {
+          "name": "Sog‘liqni saqlash",
+          "title": "Bemorlar uchun tez tibbiy yordam xizmati va shifokorlarni kerakli joyga o‘z vaqtida yetib borishini taminlovchi maxsus transportni buyurtma qiling."
+        },
+        "construction": {
+          "name": "Qurilish uchun",
+          "title": "Qurilish materiallari va turli xildagi yuk avtomobillarini qurilish maydonlariga tezkor yetkazib berish xizmati."
+        },
+        "government": {
+          "name": "Korxonalar uchun",
+          "title": "Rahbarlar va xodimlar uchun ishonchli hamda qulay transportni tanlang."
+        },
+        "education": {
+          "name": "Jamoaviy sayohat",
+          "title": "Qarindoshlar, do‘stlar, talabalar, o‘quvchilar yoki o‘qituvchilar uchun istalgan turdagi sayohatlarga mos miniven va avtobuslar."
+        },
+        "hospitality": {
+          "name": "Mehmonlaringiz uchun",
+          "title": "Muhim biznes hamkorlaringiz yoki obro‘li mehmonlaringiz uchun maxsus transportlar: VIP, Premier yoki Elit tariflaridan istalgan birini tanlashingiz mumkin."
+        }
+      }
+    },
+
+    "account": {
+      "header": "Bugunoq boshlang",
+      "text": "Tashkilotingizdagi muhim insonlar uchun transportni tashkil qilish endi juda oson. O‘z tashkilotingiz uchun hisob ochmoqchi bo‘lsangiz pastdagi tugmani bosing!",
+      "btn": "Hisob yaratish",
+      "link": "Yordam markazimizga tashrif buyuring"
+    },
+    "faq": {
+      "header": "Tez-tez so‘raladigan savollar",
+      "items": [
+        {
+          "question": "Vector Business xizmatidan foydalanmoqchiman. Qanday boshlayman?",
+          "answer": "Buning uchun, vector-taxi.uz/business/contact sahifasi orqali ro‘yxatdan o‘ting."
+        },
+        {
+          "question": "Vector Business hisobini yaratish uchun to‘lov bormi?",
+          "answer": "Tashkilotingiz uchun Vector Business hisobini yaratish bepul va hech qanday oylik tarif uchun to‘lov talab qilinmaydi."
+        },
+        {
+          "question": "Qanday qilib menga mos Vector Business mahsulotini aniqlayman?",
+          "answer": "Hisob yaratganingizdan so‘ng, ehtiyojlaringizga mos mahsulotni aniqlashda yordam berish uchun sizga bir nechta savollar beramiz. Vector mahsulotlari haqida vector-taxi.uz/business/products sahifasida, va boshqa tashkilotlar Vector bilan qanday hamkorlik qilishini vector-taxi.uz/business orqali ko‘rishingiz mumkin."
+        },
+        {
+          "question": "Qanday qilib tizimga kiraman?",
+          "answer": "Tashkilotingizning transport dasturlarini boshqarish uchun vector-taxi.uz/business manzilidagi Vector Business portaliga kiring. Biznes profilingiz orqali safarni boshlash uchun Vector Taxi ilovasiga kiring."
+        },
+        {
+          "question": "Qo‘shimcha savollarim bor. Qanday yordam olsam bo‘ladi?",
+          "answer": "Qo‘shimcha savollaringizga javob olish uchun qo‘llab-quvvatlash xizmatimizga murojaat qiling."
+        }
+      ]
+    }
+  },
+  "businesscontact": {
+    "getintouch": {
+      "hero": "Biz bilan bog‘lanish",
+      "question": "Qaysi masala bo‘yicha bog‘lanmoqchisiz? Quyidagi variantlardan ehtiyojingizga eng mos keladiganini tanlang:",
+      "cards": {
+        "business_sales": {
+          "name": "Biznes sotuvlar bo‘limi",
+          "title": "Kompaniyam uchun Vector Business xizmatlaridan foydalanmoqchiman."
+        },
+        "account_support": {
+          "name": "Biznes hisob bo‘yicha yordam",
+          "title": "Biznes akkauntim yoki profilim bilan bog‘liq masalada yordam kerak."
+        },
+        "other_questions": {
+          "name": "Boshqa savollar",
+          "title": "O‘zimni qiziqtirgan boshqa savollarim bor."
+        }
+      }
+    },
+    "talktosales": {
+      "title": "Sotuv bo‘limi bilan bog‘lanish",
+      "description": "Vector Business haqida savollaringiz bormi? Quyidagi formani to‘ldiring – biz o‘zimiz siz bilan tez orada bog‘lanamiz.",
+      "form": {
+        "name": "Ismingiz*",
+        "phone": "Mobil raqamingiz*",
+        "email": "Elektron pochta",
+        "email1": "Majburiy emas",
+        "company": "Kompaniyangiz nomi*",
+        "helpOptions": {
+          "business_sales": "Biznes sotuvlar bo‘limi",
+          "account_support": "Biznes hisob bo‘yicha yordam",
+          "other_questions": "Boshqa savollar"
+        },
+        "message_required": "Xabar matni: 500 ta so‘zgacha",
+        "upload": "Faylni yuklash",
+        "upload1": "Faylning hajmi 50 MB dan oshmasligi kerak."
+      },
+      "button": "Yuborish"
+    },
+    "success": "Sizning so'rovingiz muvoffaqiyatli yuborildi."
+  },
+  "buspro": {
+    "home": {
+      "title": "Vector Business bilan transportdan foydalanish qulay va hamyonbop",
+      "description": "Jamoangiz uchun ishonchli va samarali transport yechimini yarating. Bugunoq Vector Business akkauntini oching.",
+      "button": "Boshlash"
+    },
+    "products": {
+      "description": "Vector Business portali orqali biznesingiz ehtiyojlariga mos transport xizmatlarini tanlang va hisobingizni oson boshqaring",
+      "options": {
+        "travel_program": {
+          "title": "Xizmat safarlari dasturi",
+          "text": "Xodimlarga ish va shaxsiy safarlarni ajratish imkonini bering, xarajatlarni avtomatlashtiring."
+        },
+        "pass": {
+          "title": "Vector safar nazorati",
+          "text": "Byudjetni va safar maqsadlarini to‘liq nazorat qiling – xodimlar faqat ish bo‘yicha tasdiqlangan manzillar uchun taksidan foydalana oladi. Shaxsiy maqsadlarda kompaniya hisobidan taksi chaqirishning oldi olinadi."
+        }
+      }
+    },
+    "concierge": {
+      "title": "Maxsus buyurtma xizmati",
+      "description": "— Smartfoni yoki Vector Taxi ilovasi bo‘lmagan biznes hamkor va mehmonlaringiz hamda xodimlaringiz uchun safarlarni o‘z nomingizdan buyurtma qiling.",
+      "cards": {
+        "schedule": {
+          "title": "Rejangizga qarab buyurtma qiling",
+          "text": "— Safarlarni hoziroq yoki yo‘lovchi tayyor bo‘lganda rejalashtirib buyurtma bering."
+        },
+        "stand_out": {
+          "title": "Raqobatchilardan ajralib turing",
+          "text": "— O‘z nomingizdan safarlar tashkil etish orqali yangi mijozlarni jalb qiling va mavjud foydalanuvchilarning sodiqligini oshiring."
+        }
+      },
+      "button": "Batafsil"
+    },
+    "travel_program": {
+      "title": "Biznes sayohat dasturi",
+      "description": "— Kompaniyangizdagi barcha safarlarni to‘liq nazorat ostiga oling. Ish va shaxsiy xarajatlarni avtomatlashtiring, hisobotlarni soddalashtiring va samaradorlikni oshiring.",
+      "cards": {
+        "expense": {
+          "title": "Soddalashtirilgan xarajat boshqaruvi",
+          "text": "— Barcha xizmatlar uchun xarajatlarni yagona ilova orqali kuzatib boring."
+        },
+        "satisfaction": {
+          "title": "Xodimlar qoniqishi",
+          "text": "— Ish safarlari va kundalik qatnovlar uchun ishonchli va qulay transport – xodimlaringiz samaradorligini oshiradi."
+        },
+        "tracking": {
+          "title": "Onlayn kuzatuv va hisobotlar",
+          "text": "— Transport harakatini jonli vaqt rejimida nazorat qiling, aniq va shaffof hisobotlarga ega bo‘ling.",
+          "button": "Batafsil"
+        }
+      }
+    }
+  },
+  "busdelivery": {
+    "header": {
+      "h2": "Biznes",
+      "h2_1": "uchun 1 soatda yetkazish xizmati",
+      "p": "Yetkazib beruvchi joʻnatmani 15 daqiqada olib ketib, darhol qabul qiluvchiga eltadi",
+      "qrcode": "Ilovani yuklab olish uchun QR kodni skaner qiling"
+    },
+    "map": {
+      "h2": "Yetkazib beruvchi sizning yaqiningizda",
+      "p": "Shahardagi keng tarmog‘imiz tufayli sizga eng yaqin yetkazib beruvchi tezda topiladi va jo‘natmangizni o‘z vaqtida kerakli manzilga eltadi."
+    },
+    "cards": {
+      "h2": "",
+      "p": "Kichik o‘lchamdagi joʻnatmani piyoda yetkazib beruvchi, yirik va ogʻir joʻnatma uchun esa mos avtomobil keladi",
+      "h3_1": "Piyoda yetkazib beruvchi",
+      "p_1": "10 kg gacha",
+      "h3_2": "Yengil avtomobil",
+      "p_2": "20 kg gacha",
+      "h3_3": "Yuk avtomobili",
+      "p_3": "1.4 t gacha"
+    },
+    "features": {
+      "h1": "Barchasini ilova orqali boshqaring",
+      "cards": [
+        {
+          "h2": "Jo‘natmangiz qayerda ekanini ko‘rib boring",
+          "p": "Yetkazib berish jarayonida jo‘natmalaringizni jonli manzilini ilova orqali kuzatib boring."
+        },
+        {
+          "h2": "Hammasi bir joyda",
+          "p": "Barcha buyurtmalar boshqaruvi — Vector Taxi ilovasida."
+        },
+        {
+          "h2": "Buyurtma tafsilotlarini belgilash",
+          "p": "Jo‘natmangiz qay tarzda yetkazilishi va to‘lov qaysi usulda amalga oshirilishini aniqlashtiring"
+        }
+      ]
+    },
+    "info": {
+      "h2": "Barcha jarayonlarni sodda tartibda amalga oshiring",
+      "h2_1": "",
+      "h3_1": "Jarayonlar aniq va nazorat ostida",
+      "p_1": "Yetkazib beruvchi ayni damda qayerda va manzilga qachon yetib borishini ilova orqali jonli vaqt rejimida kuzatib boring.",
+      "h3_2": "Tushunarli buyurtma shakli",
+      "p_2": "Yetkazmangiz parametrlarini mustaqil ravishda o‘rnating va maslahatlardan foydalaning",
+      "h3_3": "Har doim yangilangan hisobotlar",
+      "p_3": "Siz har doim voqealardan xabardor bo‘lishingiz uchun yetkazma va to‘lov ro‘yxatlari real vaqt rejimida yangilanadi"
+    },
+    "form": {
+      "h2": "Arizani to‘ldiring",
+      "p": "Ariza qoldirganingizdan so‘ng xizmatimizga ulanish tafsilotlarini muhokama qilish uchun siz bilan o‘zimiz bog‘lanamiz",
+      "full_name": "Ismingiz*",
+      "phone": "Mobil raqamingiz*",
+      "email": "Elektron pochta",
+      "email1": "Majburiy emas",
+      "company": "Kompaniya nomi*",
+      "btn": "Yuborish"
+    },
+    "faq": {
+      "h3": "Tez-tez so‘raladigan savollar",
+      "questions": [
+        {
+          "question": "Vector Delivery Business xizmatiga kim ulanishi mumkin?",
+          "answer": "Shartnoma yuridik shaxs yoki YaTT bilan tuziladi."
+        },
+        {
+          "question": "Qanday qilib ro‘yxatdan o‘tish kerak?",
+          "answer": "Ulanish uchun arizani to‘ldiring. Keyin bir soat ichida sizga o‘zimiz qo‘ng‘iroq qilib, keyingi qadamlarni muhokama qilamiz."
+        },
+        {
+          "question": "Birinchi buyurtmani berish uchun nima qilish kerak?",
+          "answer": "Birinchi yetkazmaga buyurtma berish uchun siz kompaniya to‘g‘risidagi ma‘lumotlarni to‘ldirishingiz va to‘lovlarni sozlashingiz kerak — bu tuyulganidan ko‘ra ancha oson."
+        },
+        {
+          "question": "Qanday qilib hammasi yuridik tarzda rasmiylashtiriladi?",
+          "answer": "Sizning rekvizitlaringizni olganimizdan keyin 72 soat ichida biz shartnomani elektron ko‘rinishda yuboramiz. Agar kerak bo‘lsa, qog‘oz shaklida ham imzo qo‘yamiz. Qo‘llab-quvvatlash xizmatimiz sizga jarayon davomida barcha kerakli yordamni ko‘rsatishga tayyor."
+        },
+        {
+          "question": "Yuk yetkazish xizmati qaysi shaharlarda ishlaydi?",
+          "answer": "O‘zbekistonning barcha hududla."
+        }
+      ]
+    }
+  },
+  "safety": {
+    "header": {
+      "title": "Yo‘lovchilar va haydovchilar xavfsizligi – bu bizning eng ustuvor vazifamiz",
+      "description": "Vector'da biz har bir foydalanuvchining xavfsizligini ishonch va sifatning poydevori deb bilgan holda xizmat yaratmoqdamiz. Har bir safar xotirjam, ishonchli va qulay bo‘lishi uchun biz zamonaviy texnologiyalar hamda qat‘iy standartlardan foydalanamiz."
+    },
+    "columns": {
+      "standard": {
+        "title": "Haydovchilarni tekshirish – barcha haydovchilar ishni boshlashdan oldin hujjatlari, ish tajribasi va reytingi bo‘yicha sinchkovlik bilan tekshiruvdan o‘tkaziladi.",
+        "text": "Avtomobillarning texnik holati – platformamizga faqat texnik ko‘rikdan muntazam o‘tadigan va belgilangan standartlarga javob beradigan avtomobillar qo‘shiladi.",
+        "title1": "Baholash va fikr-mulohaza – har bir safardan so‘ng, haydovchi va yo‘lovchi baholanadi. Biz xizmat sifati ustidan doimiy nazorat olib boramiz va har bir bildirilgan fikrni e‘tiborsiz qoldirmaymiz.",
+        "text1": "Safar davomida jonli kuzatuv – sizning safaringiz jonli vaqt rejimida tizim orqali kuzatib boriladi, joylashuvingizni yaqinlaringiz bilan osongina bo‘lishishingiz mumkin.",
+        "title2": "24/7 qo‘llab-quvvatlash – bizning yordam jamoamiz har doim aloqada va istalgan vaziyatda sizga yordam berishga tayyor.",
+        "text2": "Shaffof qoidalar va ishonchli himoya – ish tartibi bo‘yicha adolatli tizim, nizoli vaziyatlardan himoya va tortishuvli holatlarda qo‘llab-quvvatlash kafolatlanadi."
+      },
+      "proactive": {
+        "title": "G‘amxo‘rlik va e'tibor",
+        "heading1": "Haydovchilarning xushmuomala va g‘amxo‘r munosabati",
+        "text1": "Har bir haydovchiga yo‘lovchilarga hurmat va e‘tibor bilan xizmat ko‘rsatish standartlari o‘rgatilgan. Asosiy maqsad – safarni xotirjam, qulay va xavfsiz qilishdir.",
+        "heading2": "Chamadon va shaxsiy buyumlar bilan yordam",
+        "text2": "Bizning haydovchilarimiz sizga chamadon, qo‘l yuki va sumkalarni olib chiqish va ularni ehtiyotkorlik bilan avtomobilga joylashtirishda yordam berishdan mamnun bo‘lishadi.",
+        "btn": "Buyurtma qilish"
+      },
+      "support": {
+        "head": "Faol aloqa xizmatlari",
+        "heading1": "Aqlli kuzatuv tizimi",
+        "text1": "Safar davomida odatiy bo‘lmagan holatlarni – bir joyda uzoq to‘xtab qolish yoki yo‘nalishdan og‘ishni kuzatamiz va vaziyatni bilish uchun siz bilan bog‘lanamiz.",
+        "heading2": "Joylashuvni ulashish",
+        "text2": "Safar davomida o‘zingizning jonli joylashuvingizni yaqinlaringiz bilan ulashishingiz mumkin – ular sizning joylashuvingizni safar yakuniga qadar kuzatib borishadi.",
+        "heading3": "Maxfiylik kafolatlangan",
+        "text3": "Telefon raqamingiz yoki shaxsiy ma‘lumotlaringiz uchinchi tomon bilan ulashilmaydi.",
+        "head1": "Qo'llab-quvvatlash",
+        "heading4": "Xavfsizlik choralari",
+        "text4": "Safar davomida noqulay vaziyatda bo‘lsangiz, ilova orqali tezda xavfsizlik xizmatimizga murojaat qilishingiz mumkin.",
+        "heading5": "Doimiy xavfsizlik yordami",
+        "text5": "Xavfsizlik jamoamiz har doim telefon yoki chat orqali sizga yordam berishga tayyor.",
+        "heading6": "Maxsus treningdan o‘tgan mutaxassislar",
+        "text6": "Har bir xavfsizlik xodimi tajribali va zarur hollarda ruhiy tomonlama ham yordam berishga tayyor."
+      },
+      "special": {
+        "title": "Imkoniyati cheklangan yo‘lovchilarni qo‘llab-quvvatlash",
+        "text": "Biz har bir yo‘lovchining individual ehtiyojlarini inobatga olamiz: qulay avtomobillar taqdim etamiz va chiqishda, safar davomida hamda manzilga yetib borganda yordam ko‘rsatamiz."
+      }
+    }
+  },
+  "required": {
+    "name": "Ismingizni kiriting",
+    "email": "Elektron pochtangizni kiriting",
+    "phone": "Telefon raqamingizni kiriting",
+    "company": "Kompaniya nomini kiriting",
+    "department": "Bo‘lim tanlang",
+    "description": "Xabar matnini kiriting",
+    "file": "Faylni yuklash majburiy"
+  },
+  "about": {
+    "title": "Kompaniya haqida",
+    "certificates": {
+      "title": "Sertifikatlar va Lisensiyalar"
+    },
+    "management": {
+      "title": "Vector PVT",
+      "text": "Biz har bir xizmat ko‘rsatish standartlarini o‘rgatamiz. Asosiy maqsad – safarni xotirjam, qulay va xavfsiz qilishdir.",
+      "title2": "Biz kuchli va sodiq jamoamiz"
+    },
+    "vacancies": {
+      "title": "Vakansiyalar",
+      "apply": "Ariza yuborish",
+      "backendDeveloper": "Backend Developer",
+      "frontendDeveloper": "Frontend Developer",
+      "education": "Ta'lim",
+      "finance": "Finans",
+      "hr": "HR",
+      "design": "Dizayn",
+      "ui/ux": "UI/UX",
+      "pm": "Product manager",
+      "copyWriter": "Copywriter",
+      "flutterDeveloper": "Flutter Developer",
+      "category": "Kategoriya",
+      "analytics": "Data analytics",
+      "teamLeade": "Team Lead",
+      "all": "Barcha"
+    }
+  },
+  "application": "Ariza uchun",
+  "menu": "Menyu",
+  "home": "Bosh sahifa",
+  "preview": "Ko'rish",
+  "forDriver": "Haydovchi uchun",
+  "forRider": "Yo‘lovchi uchun",
+  "login": "Kirish",
+  "management": "Rahbariyat",
+  "certificates": "Sertifikatlar",
+  "vacancies": "Vakansiyalar",
+  "aboutCompany": "Kompaniya haqida",
+  "aboutUs": "Biz haqimizda",
+  "capacity": "Sig'imi",
+  "earningDesc": "Vector bilan haydovchilikni yangi bosqichga ko‘tar! To‘lov qo‘llanmasi bilan har bir tranzaksiya xavfsiz va oson. Strategik rejalashtirish bilan yo‘lovchilarni xursand qil, daromadingni ko‘tarish imkoniyatidan foydalan!",
+  "logout": "Chiqish",
+  "makeAnOrder": "Buyurtma qilish",
+  "enterName": "Ismingizni kiriting",
+  "enterEmail": "Elektron pochtangizni kiriting",
+  "enterCompanyName": "Kompaniya nomi",
+  "name": "Ismingiz",
+  "phone": "Telefon raqamingiz",
+  "parametrs": "Parametrlar",
+  "materials": "Qurilish materiallari",
+  "enterPhoneNumber": "Telefon raqam",
+  "email": "Elektron pochta (ixtiyoriy)",
+  "selectDepartment": "Bo‘lim tanlang",
+  "departmentName": "Bo‘lim nomi",
+  "description": "Batafsil xabar yozing",
+  "file": "Fayl",
+  "fullName": "To'liq ism",
+  "submitApplication": "Ariza yuborish",
+  "apply": "Yuborish",
+  "cencel": "Bekor qilish",
+  "phoneNumber": "Telefon raqamingiz",
+  "uploadFile": "Faylni yuklang",
+  "noData": "Ma'lumotlar mavjud emas",
+  "submit": "Yuborish",
+  "fullTime": "To'liq vaqtda",
+  "partTime": "Qismi vaqtda",
+  "tryAgain": "Qayta urinib ko'rish",
+  "enter_valid_phone": "Telefon raqamingizni to'liq kiritishingiz kerak",
+  "upload_portifolio": "Portfolyo yuklash",
+  "portifolio": "Portfolyo (ixtiyoriy)",
+  "enterDescription": "Xabar matnini kiriting",
+  "enterPhone": "Telefon raqamingizni kiriting",
+  "infosNumberTitle": "Biz emas, raqamlar gapiradi",
+  "ourCompanyValue": "Bizning kompaniyamiz qadriyatlari",
+  "infosNumberDescription": "Biz xizmatimiz haqida ko‘p gapirmaymiz – buning o‘rniga raqamlar o‘z so‘zini aytsin.",
+  "infosDeliverTitle": "Tez va ishonchli tibbiy xizmat",
+  "infosDeliverDescription": "Sizga yaqin hududda ko‘plab tez yordam mashinalari harakatlanmoqda. Hoziroq buyurtma bering, chaqiruvingizga  zudlik bilan javob beriladi.",
+  "deliveryVehicleTitle": "Yuk va jo‘natmalaringizni yetkazib berish uchun kerakli tranportni tanlang!",
+  "deliveryVehicleDescription": "Biznesingiz yo‘nalishiga mos yetkazib berish transportini bizda topasiz!",
+  "formTitle": "Biz bilan bog‘lanish",
+  "formDescription": "Foydali hamkorlik uchun ma'lumotingizni qoldiring! – biz o‘zimiz siz bilan tez orada bog‘lanamiz.",
+  "downloadTitle": "Ilovalarni yuklab oling va foydalanishni boshlang!",
+  "downloadDescription": "Ilovani yuklab oling va transport xizmatlarimizdan to‘liq hamda qulay tarzda foydalaning – yo‘lovchi yoki haydovchi sifatida!",
+  "faqTitle": "Tez-tez so‘raladigan savollar",
+  "faqDescription": " Balki sizni qiziqtirgan savolga ham javob toparsiz.",
+  "faqQuestion": "Qo‘shimcha savollaringizni yo‘llash uchun!",
+  "footerTitle": "Eng tez va xavfsiz  xizmat – biz bilan doim to‘g‘ri yo‘ldasiz!",
+  "infosAmbulanceTitle": "Tez va ishonchli tibbiy xizmat",
+  "infosAmbulanceDescription": "Shaharda ko‘plab tez yordam mashinalari mavjudligi tufayli, favqulodda holatlarda chaqiruvingizga  zudlik bilan javob beriladi.",
+  "ambulanceVehicleTitle": "Shoshiling, sog‘liq kutmaydi!",
+  "ambulanceVehicleDescription": "Siz chaqiruv yuborgan ondayoq yaqin atrofdagi tez yordam darhol yo‘lga chiqadi – kutish va kechikishsiz.",
+  "ambulanceCollabrationTitle": "Siz xususiy tibbiy muassasamisiz?",
+  "ambulanceCollabrationDescription": "Biz bilan tibbiyot biznesingizni rivojlantiring.",
+  "offer": "Qulay va manfaatli taklif",
+  "link": "Havola",
+  "riderHeadTitle": "Hamma uchun – Ehtiyojga mos tariflar",
+  "infosVehicleTitle": "Qurilish biznesingizda asqotuvchi transportlar",
+  "infosVehicleDescription": "Sizga yaqin hududda maxsus transportlar harakatlanmoqda – hoziroq buyurtma qilishni boshlang!",
+  "vehicleTitle": "Qurilish loyihangiz uchun kerakli transport turini tanlang!",
+  "vehicleDescription": "Biznesingiz yo‘nalishiga mos  maxsus transportni bizda topasiz!",
+  "vehicleCollabrationTitle": "Avtovishka, kran-manipulyator yoki avtokran xizmatlari biznesi bilan shug‘ullanasizmi?",
+  "vehicleCollabrationDescription": " Biz bilan birga daromadingizni oshiring!",
+  "infosBusTitle": "Biznesingiz uchun keng sig‘imli transport",
+  "infosBusDescription": "Sizga yaqin hududda miniven va avtobuslar harakatlanmoqda – hoziroq buyurtma qilishni boshlang!",
+  "busVehicleTitle": "Qaysi transport turi kerakligini o‘zingiz tanlang!",
+  "busVehicleDescription": "Biznesingiz yo‘nalishiga mos transportni bizda topasiz!",
+  "busCollabrationTitle": "Miniven va avtobus xizmatlari biznesi bilan shug‘ullanasizmi?",
+  "busCollabrationDescription": "Biz bilan birga daromadingizni oshiring!",
+  "infosVipTitle": " Biznesingiz uchun eng yuqori darajada xizmat ko‘rsatuvchi avtomobillar",
+  "infosVipDescription": "Sizga yaqin hududda VIP tarifidagi avtomobillar harakatlanmoqda – hoziroq buyurtma qilishni boshlang!",
+  "vipVehicleTitle": "Qaysi tarif doirasidagi avtomobillar sizga xizmat ko‘rsatishini tanlang!",
+  "vipVehicleDescription": "Biznesingiz obro‘siga mos avtomobilni bizda topasiz!",
+  "vipVehicleNotifTitle": "Ishonchli tanlov",
+  "contact": "Aloqa",
+  "footerProtect": "Barcha huquqlar himoyalangan",
+  "professionalDrivers": "Professional haydovchilar",
+  "availability": "24/7 Mavjudlik",
+  "safeSecure": "Xavfsizlik va himoya",
+  "quickBooking": "Tez bron qilish",
+  "vipCollabrationTitle": "Siz VIP transport xizmatini ko‘rsatasizmi?",
+  "interCityCollabrationTitle": "Shaharlararo tashish sohasida xizmat ko‘rsatasizmi?",
+  "taxiCollabrationTitle": "Siz taksi xizmatini ko‘rsatasizmi?",
+  "deliveryCollabrationTitle": "Siz yetkazib berish xizmatini ko‘rsatasizmi?",
+  "forBusiness": "Biznes uchun"
+}

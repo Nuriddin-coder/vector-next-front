@@ -1,0 +1,29 @@
+services:
+  vector_taxi:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: vector_taxi:latest
+    container_name: vector_taxi_app
+    ports:
+      - "6565:6565"
+    environment:
+      - NODE_ENV=production
+      - PORT=6565
+      - NEXT_PUBLIC_BASE_URL=https://api.vector-taxi.uz/api
+      - NEXT_PUBLIC_IMAGE_URL=https://vector-web.storage.pro-data.tech/
+    env_file:
+      - .env
+    restart: unless-stopped
+    networks:
+      - vector_network
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:6565"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+networks:
+  vector_network:
+    driver: bridge

@@ -1,0 +1,1313 @@
+{
+  "main": {
+    "1": {
+      "text": "Call, We'll Come",
+      "title": "With just one tap, Vector is at your service. Choose from 18 specialized ride options—including Standard, Kids, Cargo, and Ambulance. Wherever you are—we’ll be there. Fast, safe, and reliable.",
+      "btn": "Order a Ride",
+      "btn2": "See Tariffs"
+    },
+    "2": {
+      "text": "Drive with Vector – Earn Your Way",
+      "title": "Work on your schedule, drive confidently and boost your income. Fair commissions, flexible hours, and steady demand—Vector gives you endless opportunities.",
+      "btn": "Driver",
+      "btn2": "Learn More"
+    },
+    "3": {
+      "textfirst": "Ride with vector",
+      "text": "Ready, Set, Ride – Just a Few Taps Away",
+      "title": "Ready to go? With just one tap, Vector gets you there—swiftly, safely, and stress-free. Simple, smooth, and always reliable.",
+      "info": "Your ride arrives within minutes",
+      "info2": "Easily schedule rides in advance",
+      "info3": "Every ride brings you extra benefits",
+      "btn": "Book Your Ride",
+      "btn2": "Discover More"
+    },
+    "4": {
+      "text": "Vector VIP – maximum comfort",
+      "title": "Take your trips to the next level with Vector VIP! Priority bookings, luxurious vehicles, and top-tier service—an excellent choice for business trips or special meetings.",
+      "info": "Priority booking – no waiting",
+      "info2": "Business and Premium class vehicles",
+      "info3": "Top-tier service, every ride",
+      "btn": "Book VIP Ride",
+      "btn2": "View VIP Tariffs"
+    },
+    "swiper": {
+      "text": "Choose a convenient tariff — you will find a service that matches your needs with us",
+      "book": "Order",
+      "more": "See more",
+      "tariffs": {
+        "easy": {
+          "title": "Affordable and convenient",
+          "info": "Pick the time that works best for you — we’ll match you with the right driver."
+        },
+        "comfort": {
+          "title": "High Comfort Level",
+          "info": "In a hurry? Get significantly reduced wait times with the Comfort tariff."
+        },
+        "comfort_max": {
+          "title": "Comfort and Space",
+          "info": "Enjoy a daily ride in a newer, roomier car tailored to your personal preferences."
+        },
+        "premier": {
+          "title": "Family Comfort",
+          "info": "Enjoy extra space and a roomy trunk in a standard or black SUV — perfect for traveling with the whole family."
+        },
+        "elite": {
+          "title": "Plan fast and smart",
+          "info": "Check bus, train, and ferry schedules in the app and choose the best route that fits your budget."
+        },
+        "vip": {
+          "title": "Personal comfort",
+          "info": "Enjoy top-tier service every day — with modern, spacious vehicles tailored to your individual needs.",
+          "other": {
+            "vip1": {
+              "infoOther": "This option is designed for riders who value exclusive comfort and personalized service."
+            },
+            "vip2": {
+              "infoOther": "This option is designed for riders who value exclusive comfort and personalized service."
+            },
+            "vip3": {
+              "infoOther": "This option is designed for riders who value exclusive comfort and personalized service."
+            },
+            "vip4": {
+              "infoOther": "This option is designed for riders who value exclusive comfort and personalized service."
+            }
+          }
+        },
+        "intercity": {
+          "name": "Intercity",
+          "title": "Comfort for long distances",
+          "info": "A reliable, affordable, and convenient solution for intercity travel.",
+          "other": {
+            "intercity1": {
+              "nameOther": "Easy",
+              "infoOther": "The most basic and budget-friendly option for everyone."
+            },
+            "intercity2": {
+              "nameOther": "Comfort",
+              "infoOther": "Enhanced comfort with high-quality service."
+            },
+            "intercity3": {
+              "nameOther": "Comfort Max",
+              "infoOther": "Modern, spacious cars built for your comfort."
+            },
+            "intercity4": {
+              "nameOther": "Premier",
+              "infoOther": "Perfect for family trips in spacious SUV vehicles."
+            },
+            "intercity5": {
+              "nameOther": "Box",
+              "infoOther": "Special vehicle designed for cargo transport."
+            }
+          }
+        },
+        "children": {
+          "name": "Children's",
+          "title": "Safe and convenient for kids",
+          "info": "A safe and child-friendly ride option for traveling with your little ones."
+        },
+        "ambulance": {
+          "name": "Ambulance",
+          "title": "For emergencies",
+          "info": "A reliable and fast service for urgent medical transportation needs."
+        },
+        "delivery": {
+          "name": "Delivery",
+          "title": "Fast and reliable service",
+          "info": "We deliver your documents or orders quickly and securely to the right location."
+        },
+        "minivan_and_bus": {
+          "name": "Minivan and Bus",
+          "title": "Comfortable for large groups",
+          "info": "Ideal transportation option for larger groups with more seats and spacious interiors.",
+          "other": {
+            "minibus1": {
+              "infoOther": "One of the most affordable and simple tariffs."
+            },
+            "minibus2": {
+              "infoOther": "One of the most affordable and simple tariffs."
+            },
+            "minivan1": {
+              "infoOther": "Comfortable transport for larger groups."
+            },
+            "minivan2": {
+              "infoOther": "Comfortable transport for larger groups."
+            },
+            "minivan3": {
+              "infoOther": "Comfortable transport for larger groups."
+            }
+          }
+        },
+        "truck": {
+          "name": "Truck",
+          "title": "Ideal for cargo transport",
+          "info": "Flexible options for transporting goods easily and securely.",
+          "other": {
+            "truck1": {
+              "infoOther": "One of the most affordable and simple tariffs for everyone."
+            },
+            "truck2": {
+              "infoOther": "One of the most affordable and simple tariffs for everyone."
+            },
+            "truck3": {
+              "infoOther": "One of the most affordable and simple tariffs for everyone."
+            },
+            "truck4": {
+              "infoOther": "One of the most affordable and simple tariffs for everyone."
+            },
+            "truck5": {
+              "infoOther": "One of the most affordable and simple tariffs for everyone."
+            },
+            "truck6": {
+              "infoOther": "One of the most affordable and simple tariffs for everyone."
+            }
+          }
+        },
+        "dump_truck": {
+          "name": "Dump Truck",
+          "title": "Convenient hauling service",
+          "info": "Modern and reliable option for fast and secure unloading of goods and materials.",
+          "other": {
+            "dump_truck1": {
+              "nameOther": "Dump Truck 1",
+              "infoOther": "One of the most affordable and simple tariffs for everyone."
+            },
+            "dump_truck2": {
+              "infoOther": "One of the most affordable and simple tariffs for everyone."
+            }
+          }
+        },
+        "tow_truck": {
+          "name": "Tow Truck",
+          "title": "Vehicle towing service",
+          "info": "Reliable and fast towing when your car breaks down or is parked incorrectly."
+        },
+        "truck_crane": {
+          "name": "Truck Crane",
+          "title": "Heavy lifting service",
+          "info": "A safe and modern solution for lifting and transporting heavy loads with a truck-mounted crane."
+        },
+        "aerial_platform": {
+          "name": "Aerial Platform",
+          "title": "For working at heights",
+          "info": "Safe and convenient elevated platform service for working in high or hard-to-reach places."
+        },
+        "crane_manipulator": {
+          "name": "Crane Manipulator",
+          "title": "Multi-purpose lifting",
+          "info": "A flexible and convenient vehicle solution for lifting and unloading cargo."
+        }
+      }
+    },
+    "5": {
+      "text": "Vector Business – Your Reliable Corporate Partner",
+      "title": "Need effective solutions for corporate clients and cargo services? With Vector, transport and logistics for your business are always reliable.",
+      "btn": "View Business Solutions",
+      "btn2": "Contact Our Team"
+    },
+    "6": {
+      "text": "Your Safety Comes First",
+      "title": "– At Vector, safety is always the top priority. Each of our drivers receives a special safety guide.",
+      "title1": "– During working hours, their movements are constantly monitored. High-level safety is ensured across all tariffs, so you can feel safe and secure on every trip.",
+      "btn": "Learn About Safety",
+      "btn2": "View Guidelines"
+    },
+    "7": {
+      "text": "Vector Ambulance – Fast, Private Medical Transport",
+      "title": "In emergencies, every second matters. Vector Ambulance connects you instantly to our trusted private hospital partners, ensuring rapid medical response with professional care.",
+      "btn": "Request Ambulance",
+      "btn2": "Find Out More"
+    },
+    "8": {
+      "h2": "Download the apps and get started!",
+      "p1": "Scan the QR code to download the passenger app.",
+      "p2": "Scan the QR code to download the driver app.",
+      "link1": "Download the passenger app.",
+      "link2": "Download the driver app."
+    }
+  },
+  "drivermain": {
+    "1": {
+      "text": "Drive & Earn Anytime",
+      "title": "By providing your phone number and clicking “Apply to Drive,” you consent to receiving calls from Vector. By proceeding, you agree to our Terms of Use. Please read carefully. ",
+      "btn": "Apply to drive",
+      "btn2": "I agree to Vector drive's",
+      "input": "Enter mobile phone number",
+      "btn2link": "Terms of Service"
+    },
+    "2": {
+      "text": "Get Your Earnings Daily",
+      "title": "No need to wait for days! With Vector driver, you can instantly withdraw your earnings through PayMe, Click, or UzCard. Our payment system lets you access your money daily.",
+      "btnlink": "Learn How Payouts Work"
+    },
+    "3": {
+      "text": "More Trips, More Bonuses",
+      "title": "Earn even more with bonuses! Drive during peak hours or complete specific ride tasks to boost your income.",
+      "btnlink": "See Bonus Opportunities"
+    },
+    "4": {
+      "text": "How to Get Started",
+      "title": "Starting to earn with Vector is easy. Check our simple application requirements to get started.",
+      "btnlink": "Apply Now"
+    },
+    "5": {
+      "name": "Dilshod, Bukhara:",
+      "info": "The app is super easy to use, and the rides are always on time!",
+      "name1": "Malika, Namangan:",
+      "info1": "I rely on Vector go for daily commutes—fast, safe, and affordable.",
+      "name2": "Jasur, Andijan:",
+      "info2": "I’ve tried others, but Vector is the most reliable by far.",
+      "name3": "Sabina, Nukus:",
+      "info3": "It’s so convenient—no need to wait or haggle with drivers anymore."
+    }
+  },
+  "becomedriver": {
+    "heading": {
+      "header": "Hello, future driver!",
+      "h2": "Apply to become a Vector driver",
+      "text": "Download the app using this link. Or leave your phone number — we’ll help you register and you’ll be ready to start earning right away!",
+      "input": "Mobile phone number:",
+      "btn": "Next",
+      "login": "Already applied or currently a driver?",
+      "policy": "By clicking “Next,” you agree to Vector’s Terms of Service and acknowledge you have read our Privacy Policy.",
+      "policy1": "By providing your phone number and clicking “Submit”, you consent to receive text messages from Vector. Text messages may be autodialed, and data rates may apply. The frequency of text messages varies. You may text STOP to cancel any time."
+    },
+    "why": {
+      "h2": "Why become a Vector driver?",
+      "column1": "Reliable income, every day",
+      "text1": "Earn steadily and confidently. Flexible hours, constant orders, and instant payouts — no delays, no stress.",
+      "column2": "Transparent and fair payments",
+      "text2": "Track your income clearly. No hidden fees or confusing terms. Keep up to 90% of passenger payments.",
+      "column3": "More options – more freedom",
+      "text3": "Choose the rides that suit you. From Standard and Premium to Kids, Cargo, Ambulance, and Roadside Assistance — you control your day.",
+      "column4": "Continuous support, 24/7",
+      "text4": "Our dedicated support team is always online to ensure your driving experience stays smooth and worry-free."
+    },
+    "how_vector_works": "How driving with Vector works",
+    "steps": [
+      {
+        "img": "/IMG/step.png",
+        "name": "Go online and drive",
+        "title": "Activate your driver status with one tap. Start accepting orders instantly."
+      },
+      {
+        "img": "/IMG/step.png",
+        "name": "Accept rides easily",
+        "title": "See the pickup location, destination, and fare amount in advance."
+      },
+      {
+        "img": "/IMG/step.png",
+        "name": "Complete rides and earn instantly",
+        "title": "Complete trips without hassle and get paid right away. Simple, clear, and profitable."
+      }
+    ],
+    "insurance": {
+      "h2_1": "Passenger ratings",
+      "text2": "Mutual respect and safety matter. We carefully screen passengers and use a two-way rating system — creating a respectful, comfortable driving environment."
+    },
+    "faqTitle": "Frequently Asked Questions",
+    "faq": [
+      {
+        "question": "How do the different tariffs work?",
+        "answer": "We offer 18 tariffs: Standard, Premium, Kids, Ambulance, Cargo, and Roadside Assistance — each with clearly defined earning potential."
+      },
+      {
+        "question": "How quickly can I start driving?",
+        "answer": "The basic screening process usually takes less than 12 hours. Once approved, you can start earning immediately."
+      },
+      {
+        "question": "When and where is it most profitable to drive?",
+        "answer": "With Vector, any time is a good time to earn! Peak demand is usually in the morning, evening, on weekends, and holidays. Drive within the city, to airports, or intercity — the choice is yours."
+      },
+      {
+        "question": "Is driving with Vector safe?",
+        "answer": "Absolutely. We provide strict driver and passenger screening, safety training, in-app emergency button, and full insurance coverage."
+      },
+      {
+        "question": "How and when are payments received?",
+        "answer": "Your earnings are instantly transferred to your selected bank or payment app. Flexible and fast income — every day."
+      },
+      {
+        "question": "Vektor Taxi bilan haydash xavfsizmi?",
+        "answer": "Albatta. Biz qat’iy haydovchi va yo‘lovchi tekshiruvi, xavfsizlik bo‘yicha o‘quvlar, ilova ichidagi favqulodda holatlar tugmasi va to‘liq sug‘urta bilan himoyalaymiz."
+      },
+      {
+        "question": "Qanday va qachon to‘lov olinadi?",
+        "answer": "Daromadingiz siz tanlagan bank yoki to‘lov ilovasiga darhol o‘tkaziladi. Har kuni moslashuvchan va tezkor kirim."
+      },
+      {
+        "question": "What is it like to be a Vector driver?",
+        "answer": "It means freedom, flexibility, reliable income, and professional support. Thousands of Uzbek drivers choose us every day."
+      },
+      {
+        "question": "What about vehicle maintenance and costs?",
+        "answer": "We provide clear tips to help you use your car efficiently. Expert advice helps you reduce your expenses."
+      },
+      {
+        "question": "What documents are required to start?",
+        "answer": "A valid driver’s license, registered vehicle, insurance policy, and a brief technical inspection are sufficient."
+      },
+      {
+        "question": "How does insurance work?",
+        "answer": "Vector provides full commercial insurance for every ride — protecting you anytime, anywhere."
+      }
+    ]
+  },
+  "earnings": {
+    "header": {
+      "text": "The driver's guide to pay",
+      "title": "Earn steady income",
+      "text1": "Riders rely on you. You can rely on Vector  to earn well. Discover tools and strategies that help you reach your goals.",
+      "btn": "Apply to drive"
+    },
+    "how": {
+      "title": "How earning works",
+      "link1": "See exactly how much you earn from each ride",
+      "link2": "You can monitor destinations with many passengers and high demand for cars.",
+      "link3": "Reach your goals faster through bonuses",
+      "link4": "Keep 100% of your tips"
+    },
+    "transparent": {
+      "h3": "Earnings per ride",
+      "text": "The largest portion of your total income usually comes from the fare for each ride."
+    },
+    "track": {
+      "1": {
+        "h2_1": "See your earnings in advance",
+        "text": "In our cities, you can see trip details and exactly how much you’ll earn before each ride. This helps you identify high-demand areas in advance and focus on driving where the earnings are better.",
+        "h4": "The fare is based on:",
+        "list1": "Estimated time and distance to complete the trip",
+        "list2": "Distance to pick up the rider",
+        "h4_1": "It also depends on:",
+        "list3": "Number of nearby ride requests",
+        "list4": "How many drivers are on the road",
+        "list5": "Demand level at destination",
+        "text1": "Want to learn more about how earnings work with Vector? View our interactive guide."
+      },
+      "2": {
+        "h2_2": "Your earnings are clear — you see exactly how much you'll earn in the app.",
+        "text2": "You can clearly see how the passenger fare is distributed: between you, Vector, and external fees.",
+        "h4_2": "Up to 95% share per ride",
+        "text3": "After third-party deductions, you receive between 88% and 95% or even more. Rates depend on the tariff. If you pay in advance, up to 2% less may be deducted from your share.",
+        "h4_3": "Track everything in the app",
+        "text4": "The earnings section in the app shows your total weekly income and your share from passenger payments — all in one place.",
+        "btn2": "Track your earnings"
+      }
+    },
+    "bonuses": {
+      "h3": "Reach your goals faster with bonuses",
+      "text": "Bonuses help you understand when, where, and how much to drive. Bonus Hours are scheduled in advance. Bonus Zones appear live on the map."
+    },
+    "turbo": {
+      "h3": "Turbo",
+      "text": "Earn 10-40% more per ride with Turbo. You'll see Turbo times every week during busy times. Just drive when they're offered and watch your earnings stack up. Turbo is available only in select regions.",
+      "h3_1": "Bonus Hours",
+      "text1": "During Bonus Hours, you earn additional income per ride. Check the Bonus Hours in your weekly planner and drive during those times.",
+      "h3_2": "Ride Challenges",
+      "text2": "Earn a bonus by giving a set number of rides within a set time frame. You can choose a Ride Challenge that works with your driving plans.",
+      "h3_3": "Bonus Zones",
+      "text3": "See where you can earn more right now on the map. When you’re inside a Bonus Zone, a bonus will be added to your next ride."
+    },
+    "tools": {
+      "h3": "Tools to help you earn more during busy times",
+      "text": "Drive where and when demand is high to maximize your income and reduce wait times. The driver app provides the tools to find busy areas and earn more."
+    },
+    "planner": {
+      "slides": [
+        {
+          "title": "Weekly planner",
+          "text": "See all your bonuses and find out when and where to drive to earn more."
+        },
+        {
+          "title": "Work around high-demand areas",
+          "text": "Select a radius of 5–10 km and operate in busy locations."
+        },
+        {
+          "title": "Wait times on the map",
+          "text": "Find crowded passenger areas in real time and reduce your waiting time."
+        }
+      ]
+    },
+    "keep": {
+      "h3": "Keep 100% of your tips",
+      "text": "Good communication and excellent service lead to bigger tips. It’s how riders show appreciation. In 2023, drivers earned an average of 8% of their income from tips.",
+      "text1": "Check out strategies from top tippers."
+    },
+    "faq": {
+      "h3": "Frequently Asked Questions",
+      "questions": [
+        {
+          "question": "When will the money I earned during the day be credited to my account?",
+          "answer": "Payments are transferred to your account after each working day."
+        },
+        {
+          "question": "Why does the bonus amount vary each time?",
+          "answer": "Bonuses depend on location, demand, and company incentives."
+        },
+        {
+          "question": "Why does the income from each trip vary?",
+          "answer": "Earnings depend on demand, time of day, and available bonuses."
+        },
+        {
+          "question": "What are the busiest times?",
+          "answer": "Typically in the morning, evening, and on Fridays — demand is highest."
+        },
+        {
+          "question": "I have a question about the app, who can I contact?",
+          "answer": "For any app-related questions, you can contact technical support or reach out to a Vector operator."
+        }
+      ]
+    }
+  },
+  "drivercity": {
+    "findCity": "Find my city",
+    "title": "Hello! Start earning in your city.",
+    "button": "Sign up",
+    "text": "Whether you're driving to pay off debts, manage your schedule, or meet interesting people — we're here to help. The driver app connects you with nearby passengers and lets you earn whenever you want. After each trip, payments are processed through the app, and you always keep 100% of your tips.",
+    "earnSection": {
+      "title": "Earn on your own terms",
+      "highDemand": {
+        "title": "High demand",
+        "text": "We’ll keep you informed about where and when to get more requests, and how to earn bonuses in your city."
+      },
+      "clearEarnings": {
+        "title": "Clear earnings",
+        "text": "The app helps you track every penny you earn. You’ll also see full details of your bonuses."
+      },
+      "destinationMode": {
+        "title": "Heading home?",
+        "text": "Enable destination mode — you’ll only get matched with requests along your route so you can earn on your way home too."
+      }
+    },
+    "earnSection2": {
+      "title": "Necessary requirements to start working",
+      "gettingApproved": {
+        "title": "Getting approved",
+        "text": "You must meet the age requirement for your region, have a smartphone, and pass a background check. Requirements may vary by city."
+      },
+      "yourCar": {
+        "title": "Your car",
+        "text": "Your vehicle should have 4 doors and 5 to 8 seats (including the driver). A well-maintained car could qualify you for higher-paying ride options. Your car must also meet your city’s vehicle requirements."
+      }
+    }
+  },
+  "city": {
+    "findYourCity": "Find Your City",
+    "country": "Country",
+    "countryOptions": {
+      "uz": "Uzbekistan",
+      "kz": "Kazakhstan"
+    }
+  },
+  "ridermain": {
+    "1": {
+      "text": "One App. All Your Journeys.",
+      "btn": "Get Started"
+    },
+    "2": {
+      "title": "On-demand pricing for everyone",
+      "text": "Vector offers a variety of pricing options — whether you're sending your kids somewhere or calling for medical assistance. Just choose the most convenient fare in the app and place your order, and a driver will arrive quickly. Our fares are the best choice for any situation!"
+    },
+    "swiper": {
+      "text": "Your Perfect Ride, Every Time",
+      "title": "Tariffs Slider:",
+      "tarif": "Easy",
+      "tarifInfo": "Quick, affordable rides for everyday needs.",
+      "tarif2": "Standard",
+      "tarif2Info": "Reliable comfort for your daily commute.",
+      "tarif3": "Comfort",
+      "tarif3Info": "Longer rides, extra space, maximum comfort.",
+      "tarif4": "Comfort MAX",
+      "tarif4Info": "Premium comfort, quiet cars for professionals.",
+      "tarif5": "Premium",
+      "tarif5Info": "Luxury travel for business and special occasions.",
+      "tarif6": "Kids",
+      "tarif6Info": "Safe, secure rides specially equipped for children.",
+      "tarif7": "Ambulance",
+      "tarif7Info": "Urgent medical transportation with professional support.",
+      "tarif8": "Cargo",
+      "tarif8Info": "Quick, dependable delivery and cargo transport."
+    },
+    "3": {
+      "text": "Vector Premium: Luxury that Matters",
+      "title": "Discover premium comfort and exclusive service with Vector Premium. Priority pickups, executive-class cars, and drivers who prioritize your experience. For those who prefer exceptional quality in every journey.",
+      "bene": "VIP benefits:",
+      "btn": "Join Vector Premium",
+      "text2": "Vector Premium — Exclusive Benefits",
+      "title2": "Unlock priority pickup, exclusive tariffs, and unmatched comfort without the extra hassle. Enjoy priority customer service, premium vehicle selection, and guaranteed satisfaction on every ride.",
+      "btn2": "Join Vector Premium"
+    },
+    "safety": {
+      "h2": "Your safety — always a top priority",
+      "text": "At Vector, safety always comes first. Strict driver screening, special safety tariffs (Comfort Plus, Safe Kids), and ongoing training ensure that every ride is secure.",
+      "link": "See Safety Standards"
+    },
+    "swiper2": {
+      "header": "Intercity trips across Uzbekistan",
+      "slidtext": "Comfort and Comfort Max — affordable trips",
+      "slidtitle": "Travel outside the city at a fair price. Vector Taxi’s Comfort and Comfort Max rates offer competitive pricing for intercity rides.",
+      "slidbtn": "View Intercity Rides",
+      "slidtext2": "Vector VIP — Intercity rides in premium style",
+      "slidtitle2": "Travel between Uzbekistan's regions in style. Choose Vector Premium for spacious vehicles, luxurious interiors, and professional drivers — perfect for business or leisure, wherever you're headed.",
+      "slidbtn2": "Book Premium Intercity Rides",
+      "slidtext3": "Comfort — Shared intercity service",
+      "slidtitle3": "Reliable, affordable, and convenient. Whether for business or family visits, Vector Standard intercity rides make your travel across Uzbekistan stress-free and comfortable.",
+      "slidbtn3": "Book Standard Intercity Ride"
+    },
+    "millions": {
+      "h2": "Accessible transport for all",
+      "text": "At Vector, accessibility and comfort go hand in hand. Through our Ambulance, Kids, and specially equipped vehicles, we ensure every user can move freely, safely, and comfortably.",
+      "link": "About Expanded Services"
+    },
+    "5": {
+      "name": "Dilshod, Bukhara:",
+      "info": "The app is very convenient, cars arrive on time!",
+      "name1": "Malika, Namangan:",
+      "info1": "Vector helps me with my daily rides — fast, safe, and affordable.",
+      "name2": "Jasur, Andijan:",
+      "info2": "I’ve tried others too, but Vector turned out to be the most reliable.",
+      "name3": "Sabina, Nukus:",
+      "info3": "Super convenient — no more waiting for a car or bargaining over the price."
+    },
+    "forRider": "Rider"
+  },
+  "riderbusiness": {
+    "header": {
+      "h1": "Get Moving with Vector Business",
+      "text": "Simplify your corporate and cargo transportation needs across Uzbekistan. Reliable rides, smooth logistics, effortless management—everything you need, in one simple profile.",
+      "input": "Mobile phone number",
+      "btn": "Get started"
+    },
+    "benefits": {
+      "heading": "Benefits that suit your company",
+      "title1": "Easy Expense Tracking",
+      "text1": "Automate expense reporting. Less paperwork, clearer records, and easy financial management.",
+      "title2": "Always-on Support",
+      "text2": "Corporate customer support 24/7. Help exactly when you need it.",
+      "title3": "Custom Employee Profiles",
+      "text3": "Create individual or departmental profiles, making your corporate travel organized and efficient."
+    },
+    "profile": {
+      "heading": "How to set up your business profile",
+      "list1": "Open your Vector app and go to the menu",
+      "list2": "Go to profile and select business profiles",
+      "list3": "Add your payment info and expense provider so you can forward receipts",
+      "list4": "You're good to go!"
+    },
+    "heading": "Vector Business — the solution to your transport issues",
+    "travel": {
+      "header1": "Easily organize group rides",
+      "text1": "Request comfortable buses and minibuses for corporate events, team meetings, or business trips across regions.",
+
+      "header2": "Premium cars for your guests",
+      "text2": "Welcome business guests and partners in a comfortable and professional way.",
+
+      "header3": "Corporate payments — all in one place",
+      "text3": "Quickly manage all company payments through a single profile — with clear and complete reports."
+    },
+    "transportation": {
+      "title": "Take care of your people and your transportation needs",
+      "text": "Set up a Vector Business account for your organization and get started today.",
+      "button": "Create account"
+    }
+  },
+  "riderCities": {
+    "tariffs": {
+      "easy": {
+        "title": "Affordable and Convenient",
+        "info": "Head out at your preferred time. You'll be matched with the most suitable driver."
+      },
+      "children": {
+        "title": "Safe for Children",
+        "info": "A safe and child-friendly transport option for traveling with your kids."
+      },
+      "comfort": {
+        "title": "Higher Comfort Level",
+        "info": "Shorten your wait time with Comfort — a more relaxing ride is just moments away."
+      },
+      "comfort_max": {
+        "title": "Comfort and Space",
+        "info": "Enjoy a smoother daily ride in a newer, roomier car tailored to your needs."
+      },
+      "premier": {
+        "title": "Family Comfort",
+        "info": "Ride in a standard or black SUV with extra legroom and large trunk space — perfect for the whole family."
+      },
+      "elite": {
+        "title": "Plan Quickly and Easily",
+        "info": "Check bus, train, and ferry schedules in the app and find the best route for your budget."
+      },
+      "vip": {
+        "title": "Personal Comfort",
+        "info": "Daily premium service in spacious and modern vehicles tailored to your lifestyle."
+      }
+    },
+    "findCity": "Find my city",
+    "title": "We’ve got your easy ride across town",
+    "button": "Sign up",
+    "paragraph": "Whether you’re riding to work, going out with friends, or heading anywhere in between, Vector helps you get on the road in just a few taps. The app connects you with nearby drivers. Request, ride, and pay in the app.",
+    "rideHeader": "A ride for every occasion"
+  },
+  "getride": {
+    "header": "Your ride, one tap away",
+    "text": "Whether you’re headed to work, planning an intercity journey, or need urgent transport—Vector connects you quickly and easily.",
+    "text1": "Enter your phone number and we’ll send you a link to download the app. Start traveling smarter today!",
+    "input": "Enter your mobile number",
+    "submit": "By clicking “Submit,” you agree to Vector’s Terms of Service and Privacy Policy. Standard SMS rates may apply.",
+    "btn": "Submit"
+  },
+  "header": {
+    "select_language": "Select language",
+    "main": {
+      "get_ride": "Get a ride",
+      "safety": "Safety",
+      "driver": "DRIVER",
+      "rider": "RIDER",
+      "business": "Business",
+      "business2": "Collaboration",
+      "contact": "Contact"
+    },
+    "footer": {
+      "phone": "Phone",
+      "email": "Email",
+      "address": "Address",
+      "text": "Leave your details and we will contact you",
+      "btn": "Register"
+    },
+    "driver": {
+      "earnings": "Earnings",
+      "cities": "Cities",
+      "help": "Help",
+      "becomedriver": "Become a Driver",
+      "busy": "Introducing more earnings for traffic, delays, and going out of your way.",
+      "last": "See our latest improvements."
+    },
+    "rider": {
+      "cities": "Cities",
+      "forbusiness": "For Business",
+      "help": "Help",
+      "get_ride": "Get a ride"
+    },
+    "business": {
+      "products": "Products",
+      "solutions": "Solutions",
+      "customers": "Customers",
+      "resources": "Resources",
+      "contactus": "Contact us",
+      "getstarted": "Get Started",
+      "delivery": "Delivery",
+      "main": "Home Page"
+    },
+    "safety": {
+      "overview": "Overview",
+      "driver": "Driver",
+      "rider": "Rider",
+      "community": "Community Guidelines",
+      "rider_verify": "Rider Verification",
+      "reliable": "Kindness and support"
+    }
+  },
+  "businessmain": {
+    "header": {
+      "h2": "Drive your business with access to reliable rides",
+      "text": "Take care of transportation for the people who matter to your business. Create a free Vector Business account for your organization and start moving your people today.",
+      "input": "Mobile number",
+      "btn": "Create account"
+    },
+    "benefits": {
+      "h2": "Enhanced Professional Image",
+      "text1": "Impress your clients, partners, and employees with safe, comfortable, and professional transportation every time.",
+      "h2_1": "Save Valuable Time",
+      "text2": "Simplified scheduling and management—get your team and cargo exactly where they need to be, on time and hassle-free.",
+      "h2_2": "Easy Cost Control",
+      "text3": "Transparent reporting, predictable expenses, clear budgeting—manage your transportation costs effortlessly."
+    },
+    "solutions": {
+      "header": "Smart Solutions for Your Business",
+      "h2": "Employee Rides:",
+      "text1": "Ensure safe and timely employee commutes every day.",
+      "h2_1": "VIP Guest Transportation:",
+      "text2": "Professional service and premium vehicles for your important business visitors.",
+      "h2_2": "Easy Cost Control",
+      "text3": "Transparent reporting, predictable expenses, clear budgeting—manage your transportation costs effortlessly.",
+      "link": "Learn More"
+    },
+
+    "swiper": {
+      "title": "Solutions for every industry",
+      "text": "A reliable ride can be a deal-breaker or a day-maker. That’s why all kinds of organizations in all kinds of industries rely on us to provide access to rides for their customers, employees, patients, students, and guests.",
+      "list": {
+        "healthcare": {
+          "name": "Private Clinics",
+          "title": "Order reliable transport for patients and ensure doctors arrive at the right place on time."
+        },
+        "construction": {
+          "name": "Construction Sites",
+          "title": "Deliver construction materials and various types of trucks to job sites quickly and efficiently."
+        },
+        "government": {
+          "name": "For Companies",
+          "title": "Choose safe and convenient transport for your staff and officials."
+        },
+        "education": {
+          "name": "Group Travel",
+          "title": "Minivans and buses for students, schoolchildren, and teachers for any type of trip."
+        },
+        "hospitality": {
+          "name": "For Your Guests",
+          "title": "Offer your guests VIP, Premium, or Elite ride options to ensure full comfort."
+        }
+      }
+    },
+    "products": {
+      "title": "The right solution for your team — Premium, VIP, or Minivan rides.",
+      "button": "Products"
+    },
+    "account": {
+      "header": "Get started today",
+      "text": "Taking care of transportation for the people who matter to your organization is easy. Create an account for your organization.",
+      "btn": "Create an account",
+      "link": "Visit our support center"
+    },
+    "faq": {
+      "header": "FAQs",
+      "items": [
+        {
+          "question": "I want to use Vector Business. How do I get started?",
+          "answer": "First, sign up at https://business.vector.com/signup. Then, we’ll take you through a few quick steps to find the right product for you, get your account settings in place, and invite members of your team."
+        },
+        {
+          "question": "Does it cost anything to create a Vector Business account?",
+          "answer": "There is no cost to create a Vector Business account for your organization, and there is no minimum monthly spend required."
+        },
+        {
+          "question": "How do I know which Vector Business product is best?",
+          "answer": "After you sign up for an account, we’ll ask you a few questions to help you identify the Vector Business product that’s the best fit for your needs. Visit https://www.vector.com/business/products to learn more about Vector’s products, and https://www.vector.com/business/solutions to see how other organizations partner with Vector to take care of transportation for their customers, patients, employees, guests, and more."
+        },
+        {
+          "question": "How do I log in?",
+          "answer": "To manage your organization’s transportation programs, log in to the Vector Business Portal at https://business.vector.com/login. To request a ride from your business profile, log in to the Vector app."
+        },
+        {
+          "question": "I have more questions. How can I contact support?",
+          "answer": "Reach out to our support team or read our support articles at support.vectorbusiness.com.Or, log in to the Vector Business Portal to chat with us live."
+        }
+      ]
+    }
+  },
+  "businesscontact": {
+    "getintouch": {
+      "hero": "Get in Touch with an Operator",
+      "question": "What do you need help with?",
+      "cards": {
+        "business_sales": {
+          "name": "Business Sales Department",
+          "title": "I am interested in using Vector Business services at my company."
+        },
+        "account_support": {
+          "name": "Business Account Help",
+          "title": "I need help with my business account or business profile."
+        },
+        "driver_support": {
+          "name": "Driver Support",
+          "title": "I am or want to become a Vector driver and need assistance."
+        },
+        "rider_support": {
+          "name": "Rider Support",
+          "title": "I have questions about services as a rider."
+        },
+        "other_questions": {
+          "name": "Other Questions",
+          "title": "I have questions that are not listed above."
+        }
+      }
+    },
+    "talktosales": {
+      "title": "Contact the sales department",
+      "description": "Have questions about Vector Business? Fill out the form below — we’ll get in touch with you shortly.",
+      "form": {
+        "name": "Full Name",
+        "phone": "Phone Number",
+        "email": "Email Address",
+        "company": "Company Name",
+        "upload": "Choose a file",
+        "message": "Your Message",
+        "message_required": "Message text: up to 500 words",
+        "validation": {
+          "phone_required": "Phone number is required",
+          "full_name_required": "Please enter your full name",
+          "company_required": "Company name is required",
+          "message_required": "Please enter a message"
+        },
+        "helpOptions": {
+          "business_sales": "Business Sales Department",
+          "account_support": "Business account support",
+          "driver_support": "Driver Support",
+          "rider_support": "Rider Support",
+          "other_questions": "Other questions"
+        },
+        "upload1": "The file size must not exceed 50 MB"
+      },
+      "button": "Send"
+    },
+    "success": "Your request has been sent successfully."
+  },
+  "buspro": {
+    "home": {
+      "title": "Using transport with Vector Business is easy and affordable",
+      "description": "Give your team access to convenient transportation. Create a Vector Business account.",
+      "placeholder": "Enter phone number",
+      "button": "Get started"
+    },
+    "products": {
+      "title": "Easy Account Management",
+      "description": "Choose from transportation products designed to meet your business needs, and use the Vector Business Portal to easily manage your account.",
+      "options": {
+        "concierge": {
+          "title": "Concierge",
+          "text": "Request courtesy rides for customers, patients, guests, or staff — even if they don’t have the Vector app (or a smartphone)."
+        },
+        "travel_program": {
+          "title": "Business Travel Program",
+          "text": "Enable your employees to separate business and personal rides and automate (or eliminate) expensing."
+        },
+        "pass": {
+          "title": "Vector Pass",
+          "text": "Partially or fully cover rides for your people, while staying in control of budget and usage."
+        }
+      }
+    },
+    "concierge": {
+      "title": "Concierge Service",
+      "description": "Book rides for your patients, customers, or guests — even if they don’t have the Vector app.",
+      "cards": {
+        "quality": {
+          "title": "Top-tier service",
+          "text": "Delight your riders with ride offers — even if they don’t have a smartphone."
+        },
+        "schedule": {
+          "title": "Book on your schedule",
+          "text": "Request rides instantly, in advance, or when the rider is ready."
+        },
+        "stand_out": {
+          "title": "Stand out from competitors",
+          "text": "Attract new customers and boost loyalty with seamless rides via Vector."
+        }
+      },
+      "button": "Learn More"
+    },
+    "travel_program": {
+      "title": "Business Travel Program",
+      "description": "Take control of your company’s travel. Automate work and personal ride expenses, simplify reporting, and boost efficiency.",
+      "cards": {
+        "expense": {
+          "title": "Streamlined expense management",
+          "text": "Track all transportation expenses in one easy-to-use app."
+        },
+        "satisfaction": {
+          "title": "Employee satisfaction",
+          "text": "Reliable and convenient transport for work trips and daily commutes — increasing employee productivity."
+        },
+        "tracking": {
+          "title": "Online tracking and reports",
+          "text": "Monitor all rides in real-time — transparent and complete reporting at your fingertips."
+        }
+      }
+    },
+    "driveBusiness": {
+      "title": "Make business travel easier and more affordable with Vector Business",
+      "description": "Give your team better commuting options. Create a Vector Business account to get started.",
+      "placeholder": "Enter your mobile number:",
+      "button": "Get started"
+    }
+  },
+  "busdelivery": {
+    "header": {
+      "h2": "1-hour",
+      "h2_1": "delivery for business",
+      "p": "The courier picks up the package in 15 minutes and delivers it to the recipient immediately",
+      "qrcode": "Point your camera at the QR code to access the app"
+    },
+    "map": {
+      "h2": "The courier is very close",
+      "p": "There are so many of them in the city — someone to fulfill your order will easily be found nearby",
+      "video": "Your browser does not support the video tag."
+    },
+    "cards": {
+      "h2": "Deliver anything you want",
+      "p": "A foot courier will handle small parcels, and a suitable vehicle will be provided for large and heavy shipments",
+      "h3_1": "Foot courier",
+      "p_1": "Up to 10 kg",
+      "h3_2": "Light vehicle",
+      "p_2": "Up to 20 kg",
+      "h3_3": "Cargo vehicle",
+      "p_3": "Up to 1.4 t"
+    },
+    "features": {
+      "h1": "Deliver with ease",
+      "cards": [
+        {
+          "h2": "Support service right in the app",
+          "p": "All your service questions are just one tap away"
+        },
+        {
+          "h2": "Everything through the app",
+          "p": "Manage all your orders in the Yandex Go app. Deliveries are handled in the same place where you order a taxi"
+        },
+        {
+          "h2": "Your customers always know where their orders are",
+          "p": "Orders can be tracked in real time via the Yandex Go app or a browser link"
+        }
+      ]
+    },
+    "info": {
+      "h2": "All orders in one",
+      "h2_1": "personal account",
+      "h3_1": "Clear and transparent processes",
+      "p_1": "Track where the courier is and what time they will arrive — in real time",
+      "h3_2": "Clear order form",
+      "p_2": "Set up your delivery parameters independently and use helpful suggestions",
+      "h3_3": "Always up-to-date reports",
+      "p_3": "Delivery and payment records are updated in real time so you’re always informed"
+    },
+    "form": {
+      "h2": "Fill out the application",
+      "p": "We will contact you to discuss the connection details",
+      "full_name": "Full name",
+      "phone": "Phone number",
+      "email": "Email",
+      "company": "Company name",
+      "btn": "Submit"
+    },
+    "faq": {
+      "h3": "Frequently Asked Questions",
+      "questions": [
+        {
+          "question": "Who can connect to the Yandex Delivery service?",
+          "answer": "The contract is concluded with a legal entity or an individual entrepreneur."
+        },
+        {
+          "question": "How do I register?",
+          "answer": "To connect, fill out the application. Then, within an hour, a manager will call you and explain the next steps."
+        },
+        {
+          "question": "What do I need to place the first order?",
+          "answer": "To place your first delivery order, you need to fill out your company information and set up payments — it's much easier than it seems. First, we’ll ask you to enter your email, website address, and city."
+        },
+        {
+          "question": "How is everything legally formalized?",
+          "answer": "After we receive your company details, we will send the contract in electronic form within two days. If necessary, we can also sign it in paper form."
+        },
+        {
+          "question": "In which cities does the delivery service operate?",
+          "answer": "Delivery users can use this service in the city of Tashkent."
+        }
+      ]
+    }
+  },
+  "safety": {
+    "header": {
+      "title": "Safety for all — for both drivers and passengers",
+      "description": "Vector creates a safe environment where everyone feels secure. We respect both drivers and passengers and always put safety first."
+    },
+    "columns": {
+      "standard": {
+        "title": "High safety standards",
+        "link": "Learn more",
+        "items": [
+          {
+            "heading": "Everyone deserves respect",
+            "text": "We treat every user with respect and do not tolerate discrimination. If you feel unsafe, you can cancel the ride."
+          },
+          {
+            "heading": "Riding with children",
+            "text": "Passengers under 18 must be accompanied by an adult. Special car seats are required for children."
+          },
+          {
+            "heading": "Increase personal visibility",
+            "text": "Add your pronouns to your profile — it helps create a space where everyone feels valued."
+          }
+        ]
+      },
+      "proactive": {
+        "title": "Proactive safety measures",
+        "link": "Learn more",
+        "items": [
+          {
+            "heading": "Smart ride monitoring",
+            "text": "We track unusual activity during rides — such as long stops or route deviations — and check in with you."
+          },
+          {
+            "heading": "Share your location",
+            "text": "Add trusted contacts in your safety settings so your loved ones can follow your ride in real time."
+          },
+          {
+            "heading": "Privacy guaranteed",
+            "text": "Your phone number and personal data are never shared with other users."
+          },
+          {
+            "heading": "Two-way ratings",
+            "text": "If you rate someone 3 stars or less, you won’t be matched with them again."
+          }
+        ]
+      },
+      "support": {
+        "title": "Help from real humans",
+        "link": "Learn more",
+        "items": [
+          {
+            "heading": "Call center support",
+            "text": "If you feel uncomfortable, quickly contact our safety operator through the app."
+          },
+          {
+            "heading": "24/7 live safety support",
+            "text": "Our safety team is always ready to help you via phone or chat."
+          },
+          {
+            "heading": "Professionally trained staff",
+            "text": "Every safety specialist is trained and ready to offer emotional support if needed."
+          }
+        ]
+      },
+      "special": {
+        "title": "Accessibility support for passengers",
+        "link": "Learn more",
+        "items": [
+          {
+            "heading": "Support services",
+            "text": "We provide special services for passengers who are visually impaired or use wheelchairs."
+          },
+          {
+            "heading": "Accessible vehicles",
+            "text": "Transport is available that accommodates wheelchairs and mobility needs."
+          },
+          {
+            "heading": "True equality",
+            "text": "We work to ensure equal access and experience for every user."
+          }
+        ]
+      }
+    }
+  },
+  "safetycomguid": {
+    "1": {
+      "title": "COMMUNITY GUIDELINES",
+      "text": "How we share the ride."
+    },
+    "2": {
+      "text": "When you drive or ride with Vector, you're contributing to a community that puts people first. Where everyone is treated with equal respect and mutual kindness. Because we're all in this together.",
+      "faqtext": "How we share the ride.",
+      "faqtitle": "When you drive or ride with Vector, you're contributing to a community that puts people first. Where everyone is treated with equal respect and mutual kindness. Because we're all in this together.",
+      "faqtext2": "Put safety first",
+      "faqtitle2": "Safety is our top priority. We ensure a secure and comfortable ride for everyone.",
+      "faqtext3": "Do your part",
+      "faqtitle3": "Safety is everyone's responsibility. We work together to keep the ride safe and enjoyable for all."
+    },
+    "3": {
+      "text": "What if these guidelines aren't for me?",
+      "title": "We get it. Some of these guidelines aren't for everyone. But behavior that violates them isn't welcome when you're using Vector. Anyone who doesn't take these guidelines — and be permanently removed from the Vector platform."
+    },
+    "4": {
+      "text": "My motto is very simple: doesn't cost you a penny to be nice and kind, but it will cost you everything if you're not. So, if I'm free and available and somebody needs my help, I'll be the first one to jump in, without a heartbeat.",
+      "title": "— Mary, Vector driver, Chicago",
+      "text2": "Vector gives me financial freedom while staying safe. I choose my hours, and the money is great! ",
+      "title2": "— Nodira, Samarkand",
+      "text3": "I choose my hours, and the money is great!",
+      "title3": "— Ali, Tashkent"
+    }
+  },
+  "safetyriderverif": {
+    "1": {
+      "title": "COMMUNITY SAFETY",
+      "text": "Now everyone can ride verified",
+      "title2": "Safety and security are important for everyone in our community, no matter what seat they're in. Drivers have always been required to verify their profile. Now we're encouraging riders to take this safety measure, too. This will help drivers confirm that the person they're riding with is who they say they are."
+    },
+    "2": {
+      "text": "How it works",
+      "title": "Our process includes cross-checking a rider's personal information, like their legal name and phone number, using trusted, third-party databases. If their information can't be validated, riders may be asked to upload an ID. Any information provided is protected in accordance with our ",
+      "text2": "What riders see",
+      "title2": "When a rider verifies their identity, they'll get a verification badge on their profile.",
+      "text3": "What drivers see",
+      "title3": "Now drivers will see a rider's name and verification badge in addition to their rating and photo. We're also asking riders to update their profiles with accurate names and photos."
+    },
+    "3": {
+      "text": "Safety is a shared responsibility",
+      "title": "When you're in a car, it's close quarters. This gives me more confidence in accepting rides.",
+      "titleperson": "Brian R., driver since 2017*",
+      "title2": "I prefer that a driver feels comfortable with me as a rider.",
+      "titleperson2": "Maya G., rider since 2019*"
+    },
+    "4": {
+      "text": "Safety measures for all",
+      "title": "Our safety tools and policies help keep everyone safe when they're sharing the ride.",
+      "title2": "Riders and drivers can share their location with a friend, connect to live support in the app, and get check-ins if the ride has long stops or route deviations.",
+      "link": "See safety features",
+      "text2": "How we share the ride",
+      "title3": "When you drive or ride with Vector, you're contributing to a community that puts people first.",
+      "title4": "Where everyone is treated with equal respect and mutual kindness. Because we're all in this together.",
+      "link2": "Community Guidelines"
+    },
+    "5": {
+      "text": "Built in partnership with",
+      "title": "National Association of Women Law Enforcement Executives",
+      "title2": "National Organizations For Youth Safety",
+      "title3": "Polaris",
+      "title4": "Vector is fostering a safer environment and building trust within the ridesharing community. NOYS was proud to advise on the development of this feature. - Jacob Smith, Executive Director, NOYS"
+    },
+    "6": {
+      "text": "Share your thoughts",
+      "title": "We're committed to continually improving Vector. Tell us what you think about rider verification.",
+      "btn": "Give feedback"
+    },
+    "7": {
+      "text": "Frequently asked questions",
+      "textfaq": "How does rider identity verification work?",
+      "titlefaq": "When a rider verifies their identity, they'll get a verification badge on their profile.",
+      "textfaq2": "What if a rider doesn't verify their identity?",
+      "titlefaq2": "If a rider doesn't verify their identity, they may be asked to provide additional information or may be asked to upload an ID. Any information provided is protected in accordance with our privacy policy.",
+      "textfaq3": "Is rider verification mandatory?",
+      "titlefaq3": "Yes, rider verification is mandatory. Drivers will see a rider's name and verification badge in addition to their rating and photo. We're also asking riders to update their profiles with accurate names and photos.",
+      "textfaq4": "What information do drivers see about riders, and vice versa?",
+      "titlefaq4": "Drivers will see a rider's name and verification badge in addition to their rating and photo. We're also asking riders to update their profiles with accurate names and photos.",
+      "textfaq5": "What is Vector doing about rider names and photos?",
+      "titlefaq5": "We're working to improve the rider experience by asking riders to update their profiles with accurate names and photos. This will help drivers confirm that the person they're riding with is who they say they are.",
+      "textfaq6": "Can riders still request rides for others?",
+      "titlefaq6": "Yes, riders can still request rides for others. However, we encourage riders to verify their identity to help drivers confirm that the person they're riding with is who they say they are."
+    }
+  },
+  "required": {
+    "name": "Name is required",
+    "email": "Email is required",
+    "phone": "Phone number is required",
+    "company": "Company name is required",
+    "department": "Department name is required",
+    "description": "Description is required",
+    "file": "File is required"
+  },
+  "about": {
+    "title": "About Company",
+    "certificates": {
+      "title": "Certificates & Licenses"
+    },
+    "management": {
+      "title": "Vector PVT",
+      "text": "We don't talk much about our service - instead, we let the numbers speak for themselves.",
+      "title2": "Our strong and loyal team"
+    },
+    "vacancies": {
+      "title": "Vacancies",
+      "apply": "Apply",
+      "backendDeveloper": "Backend Developer",
+      "frontendDeveloper": "Frontend Developer",
+      "education": "Education",
+      "finance": "Finance",
+      "design": "Design",
+      "hr": "HR",
+      "flutterDeveloper": "Flutter Developer",
+      "ui/ux": "UI/UX",
+      "category": "Categorie",
+      "pm": "Product manager",
+      "copyWriter": "Copywriter",
+      "analytics": "Data analytics",
+      "teamLeade": "Team Lead",
+      "all": "All"
+    }
+  },
+  "application": "Application",
+  "menu": "Menu",
+  "home": "Home",
+  "preview": "Preview",
+  "fullName": "Full name",
+  "phoneNumber": "Phone number",
+  "forDriver": "For Driver",
+  "forRider": "For Rider",
+  "login": "Login",
+  "earningDesc": "Elevate your driving experience with Vector! With the payment guide, every transaction is secure and effortless. Plan strategically, delight your passengers, and seize the opportunity to boost your earnings!",
+  "logout": "Logout",
+  "capacity": "Capacity",
+  "fullTime": "Full Time",
+  "partTime": "Part Time",
+  "ourCompanyValue": "Our company values",
+  "management": "Management",
+  "tryAgain": "Try again",
+  "certificates": "Certificates",
+  "vacancies": "Vacancies",
+  "enter_valid_phone": "Enter a valid phone number",
+  "aboutCompany": "About Company",
+  "parametrs": "Parameters",
+  "materials": "Construction materials",
+  "makeAnOrder": "Make an order",
+  "enterName": "Enter your name",
+  "enterEmail": "Enter your email",
+  "enterCompanyName": "Enter your company name",
+  "enterPhoneNumber": "Phone number",
+  "name": "Name",
+  "link": "Link",
+  "email": "Email (optional)",
+  "submitApplication": "Submit application",
+  "phone": "Phone number",
+  "apply": "Apply",
+  "riderHeadTitle": "For everyone – Needs-based tariffs",
+  "cencel": "Cancel",
+  "portifolio": "Portfolio link (optional)",
+  "upload_portifolio": "Upload portfolio",
+  "departmentName": "Department name",
+  "selectDepartment": "Select department",
+  "description": "Write a detailed message",
+  "file": "File",
+  "aboutUs": "About us",
+  "uploadFile": "Upload file",
+  "enterPhone": "Enter your phone number",
+  "submit": "Submit",
+  "enterDescription": "Enter your description",
+  "infosNumberTitle": "Let the numbers do the talking, not us",
+  "infosNumberDescription": "We don't talk much about our service – let the numbers do the talking instead.",
+  "infosDeliverTitle": "Fast and reliable medical service",
+  "infosDeliverDescription": "There are many ambulances operating in your area. Order now and your call will be answered immediately.",
+  "deliveryVehicleTitle": "Choose the right transport for your cargo and shipments!",
+  "deliveryVehicleDescription": "We will find the right delivery transport for your business!",
+  "formTitle": "Contact us",
+  "formDescription": "Leave your information for a fruitful cooperation! - we will contact you soon.",
+  "downloadTitle": "Download the app and start using it!",
+  "downloadDescription": "Download the app and enjoy our transport services to the fullest and most convenient way – as a passenger or driver!",
+  "faqTitle": "Frequently Asked Questions",
+  "faqDescription": "Maybe you will find the answer to your question.",
+  "faqQuestion": "To send your additional questions!",
+  "footerTitle": "The fastest and safest service - with us you are always on the right track!",
+  "infosAmbulanceTitle": "Fast and reliable medical service",
+  "infosAmbulanceDescription": "Due to the large number of ambulances in the city, your call will be answered immediately in case of emergency.",
+  "ambulanceVehicleTitle": "Hurry up, health doesn't wait!",
+  "ambulanceVehicleDescription": "As soon as you send a call, the nearest ambulance will immediately arrive – without waiting or delay.",
+  "ambulanceCollabrationTitle": "Are you a private medical institution?",
+  "ambulanceCollabrationDescription": "Grow your medical business with us.",
+  "offer": "Convenient and profitable offer",
+  "infosVehicleTitle": "Transport that will help your construction business",
+  "infosVehicleDescription": "Special transports are operating in your area - start ordering now!",
+  "vehicleTitle": "Choose the right type of transport for your construction project!",
+  "vehicleDescription": "We will find the special transport that suits your business!",
+  "vehicleCollabrationTitle": "Are you in the aerial platform, crane manipulator, or truck crane services business?",
+  "vehicleCollabrationDescription": " Increase your income with us!",
+  "infosBusTitle": " Large-capacity transport for your business",
+  "infosBusDescription": " Minivans and buses are moving in your area - start booking now!",
+  "busVehicleTitle": "Choose the type of transport you need!",
+  "busVehicleDescription": "We will find the right transport for your business!",
+  "busCollabrationTitle": "Are you in the minivan and bus services business?",
+  "busCollabrationDescription": "Increase your income with us!",
+  "infosVipTitle": "Cars that provide the highest level of service for your business",
+  "infosVipDescription": " VIP cars are moving in your area – start ordering now!",
+  "vipVehicleTitle": "Choose which cars in which tariff range will serve you!",
+  "vipVehicleDescription": "You will find a car that matches the reputation of your business with us!",
+  "vipVehicleNotifTitle": "A reliable choice",
+  "contact": "Contact",
+  "footerProtect": "All rights reserved",
+  "professionalDrivers": "Professional drivers",
+  "availability": "24/7 Availability",
+  "safeSecure": "Safety & security",
+  "quickBooking": "Quick booking",
+  "interCityCollabrationTitle": "Do you provide intercity transport?",
+  "vipCollabrationTitle": "Do you offer VIP transport services?",
+  "taxiCollabrationTitle": "Do you offer taxi services?",
+  "deliveryCollabrationTitle": "",
+  "noData": "No data",
+  "forBusiness": "For Business"
+}
